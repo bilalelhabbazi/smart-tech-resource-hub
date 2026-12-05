@@ -6,7 +6,8 @@ target/
 __pycache__/
 *.pyc
 .pytest_cache/
-models/
+/models/
+/ml-service/models/
 mlruns/
 *.log
 .idea/
