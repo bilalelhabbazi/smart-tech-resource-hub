@@ -1,0 +1,29 @@
+@startuml activity-ingestion
+start
+:Admin : URL / fichier CSV-JSON / synchronisation API;
+:Créer un job d'ingestion (journal);
+:Extraction des champs autorisés\n(titre, description, URL, auteur, date, tags, langue, identifiant);
+:Normalisation\n(URL canonique, alias de technologies, langue, dates);
+if (Champs obligatoires valides ?) then (non)
+  :Compter en échec + journaliser;
+  stop
+endif
+if (Doublon (URL canonique / source+id externe) ?) then (oui)
+  if (Même source + même id externe ?) then (oui)
+    :Mise à jour des métadonnées\n(statut admin conservé);
+  else (non)
+    :Compter comme doublon;
+  endif
+else (non)
+  :Validation licence\n(statut : autorisée / attribution / limitée / à vérifier);
+  if (Publication automatique ?) then (oui)
+    :Statut ACTIVE;
+  else (non)
+    :Statut PENDING_REVIEW;
+  endif
+  :Stockage PostgreSQL\n(provenance, collected_at, licence);
+endif
+:Indexation\n(plein texte PostgreSQL ; TF-IDF au prochain rafraîchissement ML);
+:Clôturer le job (SUCCESS / PARTIAL / FAILED);
+stop
+@enduml

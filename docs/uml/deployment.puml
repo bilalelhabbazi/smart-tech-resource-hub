@@ -1,0 +1,38 @@
+@startuml deployment
+node "Hôte Docker (réseau sth-net)" {
+  node "frontend\nnginx:1.27 :80 → 3000" as FE
+  node "backend\nSpring Boot :8080" as BE
+  node "ml-service\nFastAPI :8000" as ML
+  database "postgres:16\n:5432\n[vol pg-data]" as PG
+  database "redis:7.4\n:6379\n[vol redis-data]" as RD
+  queue "kafka 3.8 (KRaft)\n:9092 / 29092\n[vol kafka-data]" as K
+  node "kafka-ui :8085" as KUI
+  node "mlflow :5000\n[vol mlflow-data]" as MF
+  node "prefect-server :4200\n[vol prefect-data]" as PS
+  node "prefect-worker\n(flows planifiés)" as PW
+  node "prometheus :9090\n[vol prometheus-data]" as PR
+  node "grafana :3001\n[vol grafana-data]" as GF
+}
+FE --> BE : /api (proxy)
+BE --> PG
+BE --> RD
+BE --> K
+BE --> ML : HTTP + X-Internal-Token
+ML --> PG
+ML --> MF
+ML ..> "[vol ml-models]" : artefacts versionnés
+PW --> PS
+PW --> ML
+PW --> BE : /api/internal
+KUI --> K
+PR --> BE : /actuator/prometheus
+PR --> ML : /metrics
+GF --> PR
+note bottom of PG
+Profils Compose :
+core = postgres, redis, backend, frontend
+data = kafka, kafka-ui
+ml = ml-service, mlflow, prefect
+monitoring = prometheus, grafana
+end note
+@enduml

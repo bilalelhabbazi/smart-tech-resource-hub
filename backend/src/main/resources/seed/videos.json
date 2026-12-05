@@ -1,0 +1,325 @@
+[
+ {
+  "title": "Learn Python - Full Course for Beginners",
+  "canonicalUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+  "embedUrl": "https://www.youtube.com/embed/rfscVS0vtbw",
+  "thumbnailUrl": "https://i.ytimg.com/vi/rfscVS0vtbw/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Python",
+  "technologies": [
+   "Python"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 268,
+  "author": "freeCodeCamp.org",
+  "publisher": "freeCodeCamp.org",
+  "sourceName": "YouTube",
+  "externalId": "rfscVS0vtbw",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "freeCodeCamp.org",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Cours vidéo complet d'introduction à Python : variables, fonctions, boucles, classes et projets.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "But what is a neural network? | Deep learning chapter 1",
+  "canonicalUrl": "https://www.youtube.com/watch?v=aircAruvnKk",
+  "embedUrl": "https://www.youtube.com/embed/aircAruvnKk",
+  "thumbnailUrl": "https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Data & IA",
+  "technologies": [
+   "Deep Learning",
+   "Machine Learning"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 19,
+  "author": "3Blue1Brown",
+  "publisher": "3Blue1Brown",
+  "sourceName": "YouTube",
+  "externalId": "aircAruvnKk",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "3Blue1Brown",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Explication visuelle de la structure d'un réseau de neurones et de son fonctionnement.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "Machine Learning for Everybody – Full Course",
+  "canonicalUrl": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+  "embedUrl": "https://www.youtube.com/embed/i_LwzRVP7bg",
+  "thumbnailUrl": "https://i.ytimg.com/vi/i_LwzRVP7bg/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Data & IA",
+  "technologies": [
+   "Machine Learning",
+   "Python",
+   "scikit-learn"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 233,
+  "author": "freeCodeCamp.org",
+  "publisher": "freeCodeCamp.org",
+  "sourceName": "YouTube",
+  "externalId": "i_LwzRVP7bg",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "freeCodeCamp.org",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Introduction pratique au machine learning : régression, classification, réseaux de neurones avec Python.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
+  "canonicalUrl": "https://www.youtube.com/watch?v=3c-iBn73dDE",
+  "embedUrl": "https://www.youtube.com/embed/3c-iBn73dDE",
+  "thumbnailUrl": "https://i.ytimg.com/vi/3c-iBn73dDE/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Docker",
+   "Docker Compose"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 166,
+  "author": "TechWorld with Nana",
+  "publisher": "TechWorld with Nana",
+  "sourceName": "YouTube",
+  "externalId": "3c-iBn73dDE",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "TechWorld with Nana",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Conteneurs, images, volumes, Docker Compose et déploiement, pas à pas.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+  "canonicalUrl": "https://www.youtube.com/watch?v=X48VuDVv0do",
+  "embedUrl": "https://www.youtube.com/embed/X48VuDVv0do",
+  "thumbnailUrl": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Kubernetes",
+   "Docker"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 236,
+  "author": "TechWorld with Nana",
+  "publisher": "TechWorld with Nana",
+  "sourceName": "YouTube",
+  "externalId": "X48VuDVv0do",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "TechWorld with Nana",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Architecture Kubernetes, pods, services, déploiements, Helm et configuration.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "Learn JavaScript - Full Course for Beginners",
+  "canonicalUrl": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+  "embedUrl": "https://www.youtube.com/embed/PkZNo7MFNFg",
+  "thumbnailUrl": "https://i.ytimg.com/vi/PkZNo7MFNFg/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "JavaScript",
+  "technologies": [
+   "JavaScript"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 206,
+  "author": "freeCodeCamp.org",
+  "publisher": "freeCodeCamp.org",
+  "sourceName": "YouTube",
+  "externalId": "PkZNo7MFNFg",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "freeCodeCamp.org",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Les bases de JavaScript : variables, fonctions, objets, boucles et manipulation de données.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "React Course - Beginner's Tutorial for React JavaScript Library [2022]",
+  "canonicalUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8",
+  "embedUrl": "https://www.youtube.com/embed/bMknfKXIFA8",
+  "thumbnailUrl": "https://i.ytimg.com/vi/bMknfKXIFA8/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "JavaScript",
+  "technologies": [
+   "React",
+   "JavaScript"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 719,
+  "author": "freeCodeCamp.org",
+  "publisher": "freeCodeCamp.org",
+  "sourceName": "YouTube",
+  "externalId": "bMknfKXIFA8",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "freeCodeCamp.org",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Cours React complet : composants, props, state, hooks et projets guidés.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "SQL Tutorial - Full Database Course for Beginners",
+  "canonicalUrl": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+  "embedUrl": "https://www.youtube.com/embed/HXV3zeQKqGY",
+  "thumbnailUrl": "https://i.ytimg.com/vi/HXV3zeQKqGY/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Bases de données",
+  "technologies": [
+   "SQL"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 260,
+  "author": "freeCodeCamp.org",
+  "publisher": "freeCodeCamp.org",
+  "sourceName": "YouTube",
+  "externalId": "HXV3zeQKqGY",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "freeCodeCamp.org",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Bases de données relationnelles et SQL : requêtes, jointures, fonctions et conception de schéma.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "Git and GitHub for Beginners - Crash Course",
+  "canonicalUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+  "embedUrl": "https://www.youtube.com/embed/RGOj5yH7evk",
+  "thumbnailUrl": "https://i.ytimg.com/vi/RGOj5yH7evk/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Outils développeur",
+  "technologies": [
+   "Git",
+   "GitHub"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 69,
+  "author": "freeCodeCamp.org",
+  "publisher": "freeCodeCamp.org",
+  "sourceName": "YouTube",
+  "externalId": "RGOj5yH7evk",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "freeCodeCamp.org",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Commits, branches, fusion, pull requests et collaboration avec Git et GitHub.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "Harvard CS50 – Full Computer Science University Course",
+  "canonicalUrl": "https://www.youtube.com/watch?v=8mAITcNt710",
+  "embedUrl": "https://www.youtube.com/embed/8mAITcNt710",
+  "thumbnailUrl": "https://i.ytimg.com/vi/8mAITcNt710/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Outils développeur",
+  "technologies": [
+   "Algorithms",
+   "C",
+   "Python"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 1470,
+  "author": "freeCodeCamp.org",
+  "publisher": "freeCodeCamp.org",
+  "sourceName": "YouTube",
+  "externalId": "8mAITcNt710",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "freeCodeCamp.org",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Le cours d'informatique de Harvard : algorithmes, structures de données, C, Python, SQL et web.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "Java Full Course for free ☕",
+  "canonicalUrl": "https://www.youtube.com/watch?v=xk4_1vDrzzo",
+  "embedUrl": "https://www.youtube.com/embed/xk4_1vDrzzo",
+  "thumbnailUrl": "https://i.ytimg.com/vi/xk4_1vDrzzo/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Java",
+  "technologies": [
+   "Java"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 720,
+  "author": "Bro Code",
+  "publisher": "Bro Code",
+  "sourceName": "YouTube",
+  "externalId": "xk4_1vDrzzo",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "Bro Code",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Cours Java complet : syntaxe, programmation orientée objet, collections, exceptions et GUI.",
+  "tags": [
+   "video"
+  ]
+ },
+ {
+  "title": "Spring Boot Tutorial | Full Course [2023] [NEW]",
+  "canonicalUrl": "https://www.youtube.com/watch?v=9SGDpanrc8U",
+  "embedUrl": "https://www.youtube.com/embed/9SGDpanrc8U",
+  "thumbnailUrl": "https://i.ytimg.com/vi/9SGDpanrc8U/hqdefault.jpg",
+  "resourceType": "VIDEO",
+  "category": "Java",
+  "technologies": [
+   "Java",
+   "Spring Boot",
+   "PostgreSQL"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 120,
+  "author": "Amigoscode",
+  "publisher": "Amigoscode",
+  "sourceName": "YouTube",
+  "externalId": "9SGDpanrc8U",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "attribution": "Amigoscode",
+  "usageNotes": "Lecture via le lecteur YouTube officiel intégré ; aucune vidéo n'est téléchargée ni ré-hébergée.",
+  "description": "Construire une API REST avec Spring Boot, Spring Data JPA et PostgreSQL.",
+  "tags": [
+   "video"
+  ]
+ }
+]

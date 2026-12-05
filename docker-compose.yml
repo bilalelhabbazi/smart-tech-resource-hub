@@ -1,0 +1,247 @@
+# Smart Tech Resource Hub — orchestration Docker Compose
+# Profils : core | data | ml | monitoring | full
+#   make core   -> postgres, redis, backend, frontend
+#   make full   -> l'ensemble de la plateforme
+name: smart-tech-hub
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+networks:
+  sth-net:
+    driver: bridge
+
+volumes:
+  pg-data:
+  redis-data:
+  kafka-data:
+  mlflow-data:
+  ml-models:
+  prefect-data:
+  prometheus-data:
+  grafana-data:
+
+services:
+  # ---------------------------------------------------------------- core
+  postgres:
+    image: postgres:16-alpine
+    profiles: ["core", "full"]
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-sth}
+      POSTGRES_USER: ${POSTGRES_USER:-sth}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sth_dev_password}
+    ports: ["5432:5432"]
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+      - ./scripts/postgres-init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-sth} -d ${POSTGRES_DB:-sth}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.4-alpine
+    profiles: ["core", "full"]
+    command: ["redis-server", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru", "--save", "300", "10"]
+    ports: ["6379:6379"]
+    volumes: [redis-data:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    image: sth/backend:latest
+    profiles: ["core", "full"]
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      DB_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-sth}
+      DB_USER: ${POSTGRES_USER:-sth}
+      DB_PASSWORD: ${POSTGRES_PASSWORD:-sth_dev_password}
+      REDIS_HOST: redis
+      KAFKA_ENABLED: ${KAFKA_ENABLED:-false}
+      KAFKA_BOOTSTRAP: kafka:9092
+      ML_SERVICE_URL: http://ml-service:8000
+      JWT_SECRET: ${JWT_SECRET:?Définir JWT_SECRET dans .env}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@sth.local}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Définir ADMIN_PASSWORD dans .env}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000,http://localhost:3002,http://localhost:5173}
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+      YOUTUBE_API_KEY: ${YOUTUBE_API_KEY:-}
+      ML_INTERNAL_TOKEN: ${ML_INTERNAL_TOKEN:-change-me-internal}
+    ports: ["8080:8080"]
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health | grep -q UP"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: ${VITE_API_URL:-/api}
+    image: sth/frontend:latest
+    profiles: ["core", "full"]
+    depends_on: [backend]
+    ports: ["3002:80"]
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------- data
+  kafka:
+    image: apache/kafka:3.8.0
+    profiles: ["data", "full"]
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:29092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,EXTERNAL://localhost:29092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_LOG_RETENTION_HOURS: 168        # rétention bornée (7 jours)
+      KAFKA_LOG_RETENTION_BYTES: 536870912  # 512 Mo par partition
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+    ports: ["29092:29092"]
+    volumes: [kafka-data:/var/lib/kafka/data]
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list >/dev/null 2>&1"]
+      interval: 10s
+      retries: 20
+      start_period: 20s
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  kafka-ui:
+    image: provectuslabs/kafka-ui:v0.7.2
+    profiles: ["data", "full"]
+    depends_on: [kafka]
+    environment:
+      KAFKA_CLUSTERS_0_NAME: sth
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
+    ports: ["8085:8080"]
+    networks: [sth-net]
+    logging: *default-logging
+
+  # ---------------------------------------------------------------- ml
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v3.1.0
+    profiles: ["ml", "full"]
+    command: >
+      mlflow server --host 0.0.0.0 --port 5000
+      --backend-store-uri sqlite:////mlflow/mlflow.db
+      --artifacts-destination /mlflow/artifacts
+      --serve-artifacts
+    ports: ["5000:5000"]
+    volumes: [mlflow-data:/mlflow]
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  ml-service:
+    build: ./ml-service
+    image: sth/ml-service:latest
+    profiles: ["ml", "full"]
+    depends_on:
+      postgres: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-sth}:${POSTGRES_PASSWORD:-sth_dev_password}@postgres:5432/${POSTGRES_DB:-sth}
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      MODEL_DIR: /models
+      ML_INTERNAL_TOKEN: ${ML_INTERNAL_TOKEN:-change-me-internal}
+    ports: ["8000:8000"]
+    volumes: [ml-models:/models]   # modèles versionnés hors de l'image
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      retries: 20
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  prefect-server:
+    image: prefecthq/prefect:3.0.10-python3.12
+    profiles: ["ml", "full"]
+    command: prefect server start --host 0.0.0.0
+    environment:
+      PREFECT_HOME: /data
+    ports: ["4200:4200"]
+    volumes: [prefect-data:/data]
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  prefect-worker:
+    build: ./orchestration
+    image: sth/orchestration:latest
+    profiles: ["ml", "full"]
+    depends_on: [prefect-server, ml-service]
+    environment:
+      PREFECT_API_URL: http://prefect-server:4200/api
+      ML_SERVICE_URL: http://ml-service:8000
+      BACKEND_URL: http://backend:8080
+      ML_INTERNAL_TOKEN: ${ML_INTERNAL_TOKEN:-change-me-internal}
+      RETRAIN_MIN_NEW_EVENTS: ${RETRAIN_MIN_NEW_EVENTS:-200}
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------- monitoring
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    profiles: ["monitoring", "full"]
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.path=/prometheus
+      - --storage.tsdb.retention.time=15d
+      - --storage.tsdb.retention.size=1GB
+    ports: ["9090:9090"]
+    volumes:
+      - ./monitoring/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/prometheus/alerts.yml:/etc/prometheus/alerts.yml:ro
+      - prometheus-data:/prometheus
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:11.2.2
+    profiles: ["monitoring", "full"]
+    depends_on: [prometheus]
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:?Définir GRAFANA_PASSWORD dans .env}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    ports: ["3001:3000"]
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    networks: [sth-net]
+    logging: *default-logging
+    restart: unless-stopped

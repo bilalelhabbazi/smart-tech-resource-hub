@@ -1,0 +1,43 @@
+@startuml class
+skinparam classAttributeIconSize 0
+hide empty methods
+class User { id; email; passwordHash; displayName; enabled; createdAt; lastLoginAt }
+class Role { id; name }
+class UserPreference { level; goals; onboardingDone; trackingOptIn; languages }
+class Resource { id; title; description; canonicalUrl; embedUrl; resourceType; level; language; estimatedDuration; author; publisher; publishedAt; license; licenseStatus; attribution; status; collectedAt; lastCheckedAt }
+class Category { id; name; slug }
+class Technology { id; name; slug }
+class Source { id; name; kind; connector; syncQuery; dailyQuota; syncIntervalH; autoApprove; termsUrl }
+class "License (statut)" as License <<enumeration>> { ALLOWED; ATTRIBUTION_REQUIRED; LIMITED_USE; LINK_ONLY; UNKNOWN; TO_VERIFY }
+class "Interaction (UserEvent)" as Interaction { eventId; eventType; slot; requestId; modelName; modelVersion; position; dwellMs; value; synthetic; createdAt }
+class Favorite { createdAt }
+class Rating { score; comment }
+class ResourceProgress { status; percent }
+class RecommendationImpression { requestId; slot; mode; modelName; modelVersion; resourceIds; fallback; latencyMs }
+class RecommendationConfig { slot; mode; modelName; modelVersion; defaultModel; topN; weights; timeWindowDays; diversity; freshness; minScore }
+class RecommendationConfigHistory { changedBy; changedAt; oldConfig; newConfig; reason }
+class ModelVersion { modelName; version; status; isDefault; trainedAt; params; metrics; mlflowRunId; passesGate }
+class ModelEvaluation { k; precision; recall; ndcg; map; mrr; coverage; diversity; novelty }
+class IngestionJob { kind; status; found; created; updated; duplicates; failed; log }
+
+User "*" --> "1" Role
+User "1" -- "0..1" UserPreference
+UserPreference "*" --> "*" Technology
+Resource "*" --> "0..1" Category
+Resource "*" --> "*" Technology
+Resource "*" --> "1" Source : provenance
+Resource ..> License
+User "1" -- "*" Favorite
+User "1" -- "*" Rating
+User "1" -- "*" ResourceProgress
+User "1" -- "*" Interaction
+Favorite "*" --> "1" Resource
+Rating "*" --> "1" Resource
+ResourceProgress "*" --> "1" Resource
+Interaction "*" --> "0..1" Resource
+RecommendationImpression "1" -- "*" Interaction : RECO_CLICK
+RecommendationConfig "1" -- "*" RecommendationConfigHistory
+RecommendationConfig ..> ModelVersion : résout
+ModelVersion "1" -- "*" ModelEvaluation
+IngestionJob "*" --> "0..1" Source
+@enduml

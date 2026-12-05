@@ -1,0 +1,46 @@
+@startuml use-case
+left to right direction
+skinparam actorStyle awesome
+actor Visiteur as V
+actor "Utilisateur inscrit" as U
+actor Administrateur as A
+actor "Service ML / système" as S
+U -|> V
+rectangle "Smart Tech Resource Hub" {
+  usecase "Rechercher / filtrer le catalogue" as UC1
+  usecase "Consulter une fiche ressource" as UC2
+  usecase "Voir les recommandations\n(populaires, tendances, nouveautés)" as UC3
+  usecase "S'inscrire / se connecter / récupérer son compte" as UC4
+  usecase "Onboarding (préférences)" as UC5
+  usecase "Gérer favoris, notes, progression" as UC6
+  usecase "Recommandations « Pour vous », « Continuer »" as UC7
+  usecase "Gérer / supprimer son historique" as UC8
+  usecase "CRUD ressources, import CSV/JSON" as UC9
+  usecase "Gérer catégories, technologies, sources" as UC10
+  usecase "Synchroniser une source API" as UC11
+  usecase "Configurer le moteur\n(mode, modèle, paramètres)" as UC12
+  usecase "Valider / rejeter un modèle" as UC13
+  usecase "Consulter tableau de bord & statistiques" as UC14
+  usecase "Collecter les événements" as UC15
+  usecase "Entraîner, évaluer, servir les modèles" as UC16
+  usecase "Détecter liens cassés & dérive" as UC17
+}
+V --> UC1
+V --> UC2
+V --> UC3
+V --> UC4
+U --> UC5
+U --> UC6
+U --> UC7
+U --> UC8
+A --> UC9
+A --> UC10
+A --> UC11
+A --> UC12
+A --> UC13
+A --> UC14
+S --> UC15
+S --> UC16
+S --> UC17
+UC12 ..> UC13 : <<include>> (version validée)
+@enduml

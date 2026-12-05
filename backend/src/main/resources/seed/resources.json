@@ -1,0 +1,1837 @@
+[
+ {
+  "title": "The Python Tutorial",
+  "canonicalUrl": "https://docs.python.org/3/tutorial/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Python",
+  "technologies": [
+   "Python"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 600,
+  "publisher": "Python Software Foundation",
+  "sourceName": "Python Docs",
+  "license": "PSF License",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Tutoriel officiel de Python : syntaxe, structures de données, modules, classes et bibliothèque standard."
+ },
+ {
+  "title": "Python Standard Library Reference",
+  "canonicalUrl": "https://docs.python.org/3/library/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Python",
+  "technologies": [
+   "Python"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Python Software Foundation",
+  "sourceName": "Python Docs",
+  "license": "PSF License",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Référence complète des modules de la bibliothèque standard Python."
+ },
+ {
+  "title": "Real Python Tutorials",
+  "canonicalUrl": "https://realpython.com/",
+  "resourceType": "ARTICLE",
+  "category": "Python",
+  "technologies": [
+   "Python"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Real Python",
+  "sourceName": "Real Python",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Articles et tutoriels pratiques sur Python, du débutant à l'avancé."
+ },
+ {
+  "title": "TheAlgorithms/Python",
+  "canonicalUrl": "https://github.com/TheAlgorithms/Python",
+  "resourceType": "REPOSITORY",
+  "category": "Python",
+  "technologies": [
+   "Python",
+   "Algorithms"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "TheAlgorithms",
+  "sourceName": "GitHub",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Implémentations d'algorithmes classiques en Python à but pédagogique."
+ },
+ {
+  "title": "vinta/awesome-python",
+  "canonicalUrl": "https://github.com/vinta/awesome-python",
+  "resourceType": "REPOSITORY",
+  "category": "Python",
+  "technologies": [
+   "Python"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "vinta",
+  "sourceName": "GitHub",
+  "license": "CC BY 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Liste organisée de frameworks, bibliothèques et outils Python."
+ },
+ {
+  "title": "FastAPI Documentation",
+  "canonicalUrl": "https://fastapi.tiangolo.com/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Python",
+  "technologies": [
+   "Python",
+   "FastAPI"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 300,
+  "publisher": "FastAPI",
+  "sourceName": "FastAPI Docs",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Documentation officielle de FastAPI : routage, validation Pydantic, dépendances, sécurité."
+ },
+ {
+  "title": "Django Documentation",
+  "canonicalUrl": "https://docs.djangoproject.com/en/stable/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Python",
+  "technologies": [
+   "Python",
+   "Django"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Django Software Foundation",
+  "sourceName": "Django Docs",
+  "license": "BSD",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Documentation officielle du framework web Django."
+ },
+ {
+  "title": "Flask Documentation",
+  "canonicalUrl": "https://flask.palletsprojects.com/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Python",
+  "technologies": [
+   "Python",
+   "Flask"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 180,
+  "publisher": "Pallets",
+  "sourceName": "Flask Docs",
+  "license": "BSD-3-Clause",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Documentation officielle du micro-framework Flask."
+ },
+ {
+  "title": "MIT 6.0001 Introduction to Computer Science and Programming in Python",
+  "canonicalUrl": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+  "resourceType": "COURSE",
+  "category": "Python",
+  "technologies": [
+   "Python",
+   "Algorithms"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 1800,
+  "publisher": "MIT OpenCourseWare",
+  "sourceName": "MIT OCW",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseStatus": "LIMITED_USE",
+  "description": "Cours d'introduction à la programmation et à l'informatique en Python (MIT)."
+ },
+ {
+  "title": "freeCodeCamp — Scientific Computing with Python",
+  "canonicalUrl": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+  "resourceType": "COURSE",
+  "category": "Python",
+  "technologies": [
+   "Python"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 1800,
+  "publisher": "freeCodeCamp",
+  "sourceName": "freeCodeCamp",
+  "license": "BSD-3-Clause",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Parcours interactif gratuit couvrant les bases de Python et des projets certifiants."
+ },
+ {
+  "title": "pytest Documentation",
+  "canonicalUrl": "https://docs.pytest.org/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Outils développeur",
+  "technologies": [
+   "Python",
+   "Testing"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 120,
+  "publisher": "pytest-dev",
+  "sourceName": "pytest Docs",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Framework de tests Python : fixtures, paramétrisation, plugins."
+ },
+ {
+  "title": "Dev.java — Learn Java",
+  "canonicalUrl": "https://dev.java/learn/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Java",
+  "technologies": [
+   "Java"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 900,
+  "publisher": "Oracle",
+  "sourceName": "dev.java",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Parcours officiel d'apprentissage de Java par Oracle."
+ },
+ {
+  "title": "Java SE 21 API Documentation",
+  "canonicalUrl": "https://docs.oracle.com/en/java/javase/21/docs/api/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Java",
+  "technologies": [
+   "Java"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Oracle",
+  "sourceName": "Oracle Docs",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Javadoc officielle de la plateforme Java SE 21."
+ },
+ {
+  "title": "Spring Boot Reference Documentation",
+  "canonicalUrl": "https://docs.spring.io/spring-boot/index.html",
+  "resourceType": "DOCUMENTATION",
+  "category": "Java",
+  "technologies": [
+   "Java",
+   "Spring Boot"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "VMware / Broadcom",
+  "sourceName": "Spring Docs",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Documentation de référence de Spring Boot."
+ },
+ {
+  "title": "Spring Guides",
+  "canonicalUrl": "https://spring.io/guides",
+  "resourceType": "COURSE",
+  "category": "Java",
+  "technologies": [
+   "Java",
+   "Spring Boot"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 600,
+  "publisher": "Spring",
+  "sourceName": "Spring",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Guides pas-à-pas pour construire des applications avec Spring."
+ },
+ {
+  "title": "Spring Security Reference",
+  "canonicalUrl": "https://docs.spring.io/spring-security/reference/index.html",
+  "resourceType": "DOCUMENTATION",
+  "category": "Java",
+  "technologies": [
+   "Java",
+   "Spring Security",
+   "Sécurité"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Spring",
+  "sourceName": "Spring Docs",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Authentification, autorisation, JWT/OAuth2 et protection des applications Spring."
+ },
+ {
+  "title": "spring-projects/spring-petclinic",
+  "canonicalUrl": "https://github.com/spring-projects/spring-petclinic",
+  "resourceType": "REPOSITORY",
+  "category": "Java",
+  "technologies": [
+   "Java",
+   "Spring Boot"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Spring",
+  "sourceName": "GitHub",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Application exemple de référence Spring Boot."
+ },
+ {
+  "title": "iluwatar/java-design-patterns",
+  "canonicalUrl": "https://github.com/iluwatar/java-design-patterns",
+  "resourceType": "REPOSITORY",
+  "category": "Java",
+  "technologies": [
+   "Java",
+   "Design Patterns"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "iluwatar",
+  "sourceName": "GitHub",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Design patterns implémentés en Java avec explications."
+ },
+ {
+  "title": "Baeldung — Java & Spring Tutorials",
+  "canonicalUrl": "https://www.baeldung.com/",
+  "resourceType": "ARTICLE",
+  "category": "Java",
+  "technologies": [
+   "Java",
+   "Spring Boot"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Baeldung",
+  "sourceName": "Baeldung",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Tutoriels approfondis sur Java, Spring et l'écosystème JVM."
+ },
+ {
+  "title": "Hibernate ORM Documentation",
+  "canonicalUrl": "https://hibernate.org/orm/documentation/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Java",
+  "technologies": [
+   "Java",
+   "Hibernate",
+   "SQL"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Red Hat",
+  "sourceName": "Hibernate",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Mapping objet-relationnel et JPA avec Hibernate."
+ },
+ {
+  "title": "Maven — Getting Started",
+  "canonicalUrl": "https://maven.apache.org/guides/getting-started/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Outils développeur",
+  "technologies": [
+   "Java",
+   "Maven"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 60,
+  "publisher": "Apache Software Foundation",
+  "sourceName": "Apache",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Guide de démarrage de l'outil de build Maven."
+ },
+ {
+  "title": "MDN — JavaScript Guide",
+  "canonicalUrl": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+  "resourceType": "DOCUMENTATION",
+  "category": "JavaScript",
+  "technologies": [
+   "JavaScript"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 600,
+  "publisher": "Mozilla",
+  "sourceName": "MDN Web Docs",
+  "license": "CC BY-SA 2.5",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Guide de référence du langage JavaScript par MDN."
+ },
+ {
+  "title": "MDN — Learn web development",
+  "canonicalUrl": "https://developer.mozilla.org/en-US/docs/Learn",
+  "resourceType": "COURSE",
+  "category": "JavaScript",
+  "technologies": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 2400,
+  "publisher": "Mozilla",
+  "sourceName": "MDN Web Docs",
+  "license": "CC BY-SA 2.5",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Parcours structuré pour apprendre HTML, CSS et JavaScript."
+ },
+ {
+  "title": "MDN — HTML reference",
+  "canonicalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+  "resourceType": "DOCUMENTATION",
+  "category": "JavaScript",
+  "technologies": [
+   "HTML"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Mozilla",
+  "sourceName": "MDN Web Docs",
+  "license": "CC BY-SA 2.5",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Référence des éléments et attributs HTML."
+ },
+ {
+  "title": "MDN — CSS reference",
+  "canonicalUrl": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+  "resourceType": "DOCUMENTATION",
+  "category": "JavaScript",
+  "technologies": [
+   "CSS"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Mozilla",
+  "sourceName": "MDN Web Docs",
+  "license": "CC BY-SA 2.5",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Référence des propriétés, sélecteurs et layouts CSS."
+ },
+ {
+  "title": "MDN — Web APIs",
+  "canonicalUrl": "https://developer.mozilla.org/en-US/docs/Web/API",
+  "resourceType": "DOCUMENTATION",
+  "category": "JavaScript",
+  "technologies": [
+   "JavaScript",
+   "Web APIs"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Mozilla",
+  "sourceName": "MDN Web Docs",
+  "license": "CC BY-SA 2.5",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Documentation des API du navigateur (Fetch, DOM, Storage…)."
+ },
+ {
+  "title": "The Odin Project — Foundations",
+  "canonicalUrl": "https://www.theodinproject.com/paths/foundations/courses/foundations",
+  "resourceType": "COURSE",
+  "category": "JavaScript",
+  "technologies": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Git"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 3000,
+  "publisher": "The Odin Project",
+  "sourceName": "The Odin Project",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseStatus": "LIMITED_USE",
+  "description": "Parcours open-source pour débuter le développement web."
+ },
+ {
+  "title": "The Odin Project — Full Stack JavaScript",
+  "canonicalUrl": "https://www.theodinproject.com/paths/full-stack-javascript",
+  "resourceType": "COURSE",
+  "category": "JavaScript",
+  "technologies": [
+   "JavaScript",
+   "Node.js",
+   "React"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 9000,
+  "publisher": "The Odin Project",
+  "sourceName": "The Odin Project",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseStatus": "LIMITED_USE",
+  "description": "Parcours complet full stack JavaScript (Node.js, React)."
+ },
+ {
+  "title": "javascript.info — The Modern JavaScript Tutorial",
+  "canonicalUrl": "https://javascript.info/",
+  "resourceType": "COURSE",
+  "category": "JavaScript",
+  "technologies": [
+   "JavaScript"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 1500,
+  "publisher": "Ilya Kantor",
+  "sourceName": "javascript.info",
+  "license": "CC BY-NC-SA",
+  "licenseStatus": "LIMITED_USE",
+  "description": "Tutoriel moderne et détaillé sur JavaScript."
+ },
+ {
+  "title": "React — Learn",
+  "canonicalUrl": "https://react.dev/learn",
+  "resourceType": "DOCUMENTATION",
+  "category": "JavaScript",
+  "technologies": [
+   "React",
+   "JavaScript"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 400,
+  "publisher": "Meta",
+  "sourceName": "react.dev",
+  "license": "CC BY 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Documentation officielle pour apprendre React."
+ },
+ {
+  "title": "TypeScript Handbook",
+  "canonicalUrl": "https://www.typescriptlang.org/docs/handbook/intro.html",
+  "resourceType": "DOCUMENTATION",
+  "category": "JavaScript",
+  "technologies": [
+   "TypeScript"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 300,
+  "publisher": "Microsoft",
+  "sourceName": "TypeScript Docs",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Manuel officiel de TypeScript."
+ },
+ {
+  "title": "Node.js Learn",
+  "canonicalUrl": "https://nodejs.org/en/learn",
+  "resourceType": "DOCUMENTATION",
+  "category": "JavaScript",
+  "technologies": [
+   "Node.js"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 300,
+  "publisher": "OpenJS Foundation",
+  "sourceName": "Node.js",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Guides officiels pour apprendre Node.js."
+ },
+ {
+  "title": "Vite Guide",
+  "canonicalUrl": "https://vite.dev/guide/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Outils développeur",
+  "technologies": [
+   "Vite",
+   "JavaScript"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 60,
+  "publisher": "Vite",
+  "sourceName": "Vite Docs",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Outil de build et serveur de développement front-end."
+ },
+ {
+  "title": "MUI — Material UI docs",
+  "canonicalUrl": "https://mui.com/material-ui/getting-started/",
+  "resourceType": "DOCUMENTATION",
+  "category": "JavaScript",
+  "technologies": [
+   "React",
+   "Material UI"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 120,
+  "publisher": "MUI",
+  "sourceName": "MUI",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Bibliothèque de composants React Material Design."
+ },
+ {
+  "title": "microsoft/Web-Dev-For-Beginners",
+  "canonicalUrl": "https://github.com/microsoft/Web-Dev-For-Beginners",
+  "resourceType": "REPOSITORY",
+  "category": "JavaScript",
+  "technologies": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Microsoft",
+  "sourceName": "GitHub",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Curriculum de 24 leçons pour débuter le développement web."
+ },
+ {
+  "title": "freeCodeCamp — JavaScript Algorithms and Data Structures",
+  "canonicalUrl": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/",
+  "resourceType": "COURSE",
+  "category": "JavaScript",
+  "technologies": [
+   "JavaScript",
+   "Algorithms"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 1800,
+  "publisher": "freeCodeCamp",
+  "sourceName": "freeCodeCamp",
+  "license": "BSD-3-Clause",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Parcours interactif JavaScript et structures de données."
+ },
+ {
+  "title": "Khan Academy — Computer programming",
+  "canonicalUrl": "https://www.khanacademy.org/computing/computer-programming",
+  "resourceType": "COURSE",
+  "category": "JavaScript",
+  "technologies": [
+   "JavaScript",
+   "HTML",
+   "CSS"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 1200,
+  "publisher": "Khan Academy",
+  "sourceName": "Khan Academy",
+  "license": "CC BY-NC-SA",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Leçons interactives de programmation (JS, HTML/CSS, SQL)."
+ },
+ {
+  "title": "scikit-learn User Guide",
+  "canonicalUrl": "https://scikit-learn.org/stable/user_guide.html",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "Python",
+   "scikit-learn",
+   "Machine Learning"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "scikit-learn",
+  "sourceName": "scikit-learn",
+  "license": "BSD-3-Clause",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Guide utilisateur : apprentissage supervisé, non supervisé, sélection de modèles."
+ },
+ {
+  "title": "pandas — Getting started",
+  "canonicalUrl": "https://pandas.pydata.org/docs/getting_started/index.html",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "Python",
+   "pandas"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 180,
+  "publisher": "pandas",
+  "sourceName": "pandas",
+  "license": "BSD-3-Clause",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Introduction à la manipulation de données avec pandas."
+ },
+ {
+  "title": "NumPy — Absolute beginners",
+  "canonicalUrl": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "Python",
+   "NumPy"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 90,
+  "publisher": "NumPy",
+  "sourceName": "NumPy",
+  "license": "BSD-3-Clause",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Guide NumPy pour grands débutants."
+ },
+ {
+  "title": "Kaggle Learn",
+  "canonicalUrl": "https://www.kaggle.com/learn",
+  "resourceType": "COURSE",
+  "category": "Data & IA",
+  "technologies": [
+   "Python",
+   "Machine Learning",
+   "pandas"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 1200,
+  "publisher": "Kaggle",
+  "sourceName": "Kaggle",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Micro-cours pratiques en data science et machine learning."
+ },
+ {
+  "title": "Google Machine Learning Crash Course",
+  "canonicalUrl": "https://developers.google.com/machine-learning/crash-course",
+  "resourceType": "COURSE",
+  "category": "Data & IA",
+  "technologies": [
+   "Machine Learning"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 900,
+  "publisher": "Google",
+  "sourceName": "Google Developers",
+  "license": "CC BY 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Cours accéléré sur les fondamentaux du ML."
+ },
+ {
+  "title": "Hugging Face — LLM Course",
+  "canonicalUrl": "https://huggingface.co/learn/llm-course",
+  "resourceType": "COURSE",
+  "category": "Data & IA",
+  "technologies": [
+   "NLP",
+   "Transformers",
+   "Python"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 1200,
+  "publisher": "Hugging Face",
+  "sourceName": "Hugging Face",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Cours sur les transformers, le NLP et les LLM avec l'écosystème Hugging Face."
+ },
+ {
+  "title": "huggingface/transformers",
+  "canonicalUrl": "https://github.com/huggingface/transformers",
+  "resourceType": "REPOSITORY",
+  "category": "Data & IA",
+  "technologies": [
+   "Python",
+   "Transformers",
+   "Deep Learning"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Hugging Face",
+  "sourceName": "GitHub",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Bibliothèque de modèles pré-entraînés pour NLP, vision et audio."
+ },
+ {
+  "title": "microsoft/ML-For-Beginners",
+  "canonicalUrl": "https://github.com/microsoft/ML-For-Beginners",
+  "resourceType": "REPOSITORY",
+  "category": "Data & IA",
+  "technologies": [
+   "Machine Learning",
+   "Python",
+   "scikit-learn"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Microsoft",
+  "sourceName": "GitHub",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Curriculum de 12 semaines sur le machine learning classique."
+ },
+ {
+  "title": "PyTorch Tutorials",
+  "canonicalUrl": "https://pytorch.org/tutorials/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "PyTorch",
+   "Deep Learning",
+   "Python"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 600,
+  "publisher": "PyTorch",
+  "sourceName": "PyTorch",
+  "license": "BSD-3-Clause",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Tutoriels officiels PyTorch."
+ },
+ {
+  "title": "TensorFlow Tutorials",
+  "canonicalUrl": "https://www.tensorflow.org/tutorials",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "TensorFlow",
+   "Deep Learning",
+   "Python"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 600,
+  "publisher": "Google",
+  "sourceName": "TensorFlow",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Tutoriels officiels TensorFlow et Keras."
+ },
+ {
+  "title": "MIT 6.036 Introduction to Machine Learning",
+  "canonicalUrl": "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/",
+  "resourceType": "COURSE",
+  "category": "Data & IA",
+  "technologies": [
+   "Machine Learning"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 2400,
+  "publisher": "MIT OpenCourseWare",
+  "sourceName": "MIT OCW",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseStatus": "LIMITED_USE",
+  "description": "Cours universitaire d'introduction au machine learning."
+ },
+ {
+  "title": "MLflow Documentation",
+  "canonicalUrl": "https://mlflow.org/docs/latest/index.html",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "MLflow",
+   "MLOps"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 240,
+  "publisher": "Linux Foundation",
+  "sourceName": "MLflow",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Tracking d'expériences, registre de modèles et déploiement."
+ },
+ {
+  "title": "DVC — Get Started",
+  "canonicalUrl": "https://dvc.org/doc/start",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "DVC",
+   "MLOps",
+   "Git"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 90,
+  "publisher": "Iterative",
+  "sourceName": "DVC",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Versionnement de données et pipelines ML avec DVC."
+ },
+ {
+  "title": "Apache Kafka Documentation",
+  "canonicalUrl": "https://kafka.apache.org/documentation/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "Kafka",
+   "Big Data"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Apache Software Foundation",
+  "sourceName": "Apache",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Documentation officielle d'Apache Kafka."
+ },
+ {
+  "title": "Apache Spark Documentation",
+  "canonicalUrl": "https://spark.apache.org/docs/latest/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "Spark",
+   "Big Data"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Apache Software Foundation",
+  "sourceName": "Apache",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Traitement distribué de données avec Apache Spark."
+ },
+ {
+  "title": "implicit — Fast Python Collaborative Filtering",
+  "canonicalUrl": "https://github.com/benfred/implicit",
+  "resourceType": "REPOSITORY",
+  "category": "Data & IA",
+  "technologies": [
+   "Python",
+   "Recommender Systems"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "benfred",
+  "sourceName": "GitHub",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "ALS, BPR et filtrage collaboratif implicite rapide."
+ },
+ {
+  "title": "Prefect Documentation",
+  "canonicalUrl": "https://docs.prefect.io/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "Prefect",
+   "MLOps",
+   "Python"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 120,
+  "publisher": "Prefect",
+  "sourceName": "Prefect",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Orchestration de workflows de données en Python."
+ },
+ {
+  "title": "OpenAlex API",
+  "canonicalUrl": "https://docs.openalex.org/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Data & IA",
+  "technologies": [
+   "Research",
+   "API"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "OurResearch",
+  "sourceName": "OpenAlex",
+  "license": "CC0",
+  "licenseStatus": "ALLOWED",
+  "description": "API ouverte de métadonnées scientifiques."
+ },
+ {
+  "title": "Docker — Get started",
+  "canonicalUrl": "https://docs.docker.com/get-started/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Docker"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 180,
+  "publisher": "Docker",
+  "sourceName": "Docker Docs",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Introduction aux conteneurs et à Docker."
+ },
+ {
+  "title": "Docker Compose documentation",
+  "canonicalUrl": "https://docs.docker.com/compose/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Docker",
+   "Docker Compose"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 120,
+  "publisher": "Docker",
+  "sourceName": "Docker Docs",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Définir et lancer des applications multi-conteneurs, profils et volumes."
+ },
+ {
+  "title": "Kubernetes — Tutorials",
+  "canonicalUrl": "https://kubernetes.io/docs/tutorials/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Kubernetes"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 600,
+  "publisher": "CNCF",
+  "sourceName": "Kubernetes Docs",
+  "license": "CC BY 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Tutoriels officiels Kubernetes."
+ },
+ {
+  "title": "GitHub Actions documentation",
+  "canonicalUrl": "https://docs.github.com/en/actions",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "CI/CD",
+   "GitHub"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 180,
+  "publisher": "GitHub",
+  "sourceName": "GitHub Docs",
+  "license": "CC BY 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Automatiser build, tests et déploiements avec GitHub Actions."
+ },
+ {
+  "title": "Prometheus — Getting started",
+  "canonicalUrl": "https://prometheus.io/docs/prometheus/latest/getting_started/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Prometheus",
+   "Monitoring"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 60,
+  "publisher": "CNCF",
+  "sourceName": "Prometheus",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Collecter et interroger des métriques avec Prometheus."
+ },
+ {
+  "title": "Grafana documentation",
+  "canonicalUrl": "https://grafana.com/docs/grafana/latest/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Grafana",
+   "Monitoring"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Grafana Labs",
+  "sourceName": "Grafana",
+  "license": "AGPL-3.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Dashboards et visualisation de métriques."
+ },
+ {
+  "title": "AWS Skill Builder",
+  "canonicalUrl": "https://skillbuilder.aws/",
+  "resourceType": "COURSE",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "AWS",
+   "Cloud"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 1200,
+  "publisher": "Amazon Web Services",
+  "sourceName": "AWS",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Formations officielles AWS."
+ },
+ {
+  "title": "Microsoft Learn — Azure Fundamentals",
+  "canonicalUrl": "https://learn.microsoft.com/en-us/training/azure/",
+  "resourceType": "COURSE",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Azure",
+   "Cloud"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 900,
+  "publisher": "Microsoft",
+  "sourceName": "Microsoft Learn",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Parcours d'apprentissage Azure."
+ },
+ {
+  "title": "veggiemonk/awesome-docker",
+  "canonicalUrl": "https://github.com/veggiemonk/awesome-docker",
+  "resourceType": "REPOSITORY",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Docker"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "veggiemonk",
+  "sourceName": "GitHub",
+  "license": "Apache-2.0",
+  "licenseStatus": "ALLOWED",
+  "description": "Ressources organisées sur Docker."
+ },
+ {
+  "title": "Terraform Tutorials",
+  "canonicalUrl": "https://developer.hashicorp.com/terraform/tutorials",
+  "resourceType": "COURSE",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Terraform",
+   "IaC"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 600,
+  "publisher": "HashiCorp",
+  "sourceName": "HashiCorp",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Infrastructure as Code avec Terraform."
+ },
+ {
+  "title": "Nginx documentation",
+  "canonicalUrl": "https://nginx.org/en/docs/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Nginx"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "F5 / Nginx",
+  "sourceName": "Nginx",
+  "license": "BSD-2-Clause",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Serveur web et reverse proxy Nginx."
+ },
+ {
+  "title": "PostgreSQL Tutorial (official docs)",
+  "canonicalUrl": "https://www.postgresql.org/docs/current/tutorial.html",
+  "resourceType": "DOCUMENTATION",
+  "category": "Bases de données",
+  "technologies": [
+   "PostgreSQL",
+   "SQL"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 240,
+  "publisher": "PostgreSQL Global Development Group",
+  "sourceName": "PostgreSQL Docs",
+  "license": "PostgreSQL License",
+  "licenseStatus": "ALLOWED",
+  "description": "Tutoriel officiel de PostgreSQL."
+ },
+ {
+  "title": "PostgreSQL Documentation",
+  "canonicalUrl": "https://www.postgresql.org/docs/current/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Bases de données",
+  "technologies": [
+   "PostgreSQL",
+   "SQL"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "PostgreSQL Global Development Group",
+  "sourceName": "PostgreSQL Docs",
+  "license": "PostgreSQL License",
+  "licenseStatus": "ALLOWED",
+  "description": "Documentation de référence PostgreSQL."
+ },
+ {
+  "title": "Redis documentation",
+  "canonicalUrl": "https://redis.io/docs/latest/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Bases de données",
+  "technologies": [
+   "Redis"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Redis",
+  "sourceName": "Redis Docs",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Structures de données, cache et streams Redis."
+ },
+ {
+  "title": "MongoDB University",
+  "canonicalUrl": "https://learn.mongodb.com/",
+  "resourceType": "COURSE",
+  "category": "Bases de données",
+  "technologies": [
+   "MongoDB",
+   "NoSQL"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 900,
+  "publisher": "MongoDB",
+  "sourceName": "MongoDB",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Cours officiels MongoDB."
+ },
+ {
+  "title": "SQLBolt — Learn SQL",
+  "canonicalUrl": "https://sqlbolt.com/",
+  "resourceType": "COURSE",
+  "category": "Bases de données",
+  "technologies": [
+   "SQL"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 120,
+  "publisher": "SQLBolt",
+  "sourceName": "SQLBolt",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Leçons interactives pour apprendre SQL."
+ },
+ {
+  "title": "Use The Index, Luke",
+  "canonicalUrl": "https://use-the-index-luke.com/",
+  "resourceType": "BOOK",
+  "category": "Bases de données",
+  "technologies": [
+   "SQL",
+   "Performance"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": 600,
+  "publisher": "Markus Winand",
+  "sourceName": "Use The Index, Luke",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Guide sur l'indexation et la performance SQL."
+ },
+ {
+  "title": "CMU 15-445 Database Systems",
+  "canonicalUrl": "https://15445.courses.cs.cmu.edu/",
+  "resourceType": "COURSE",
+  "category": "Bases de données",
+  "technologies": [
+   "SQL",
+   "Database Internals"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": 3000,
+  "publisher": "Carnegie Mellon University",
+  "sourceName": "CMU",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Cours sur la conception interne des SGBD."
+ },
+ {
+  "title": "Flyway documentation",
+  "canonicalUrl": "https://documentation.red-gate.com/fd",
+  "resourceType": "DOCUMENTATION",
+  "category": "Bases de données",
+  "technologies": [
+   "Flyway",
+   "SQL"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 60,
+  "publisher": "Redgate",
+  "sourceName": "Redgate",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Migrations de schéma versionnées."
+ },
+ {
+  "title": "OWASP Top Ten",
+  "canonicalUrl": "https://owasp.org/www-project-top-ten/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cybersécurité défensive",
+  "technologies": [
+   "Sécurité",
+   "Web"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 90,
+  "publisher": "OWASP Foundation",
+  "sourceName": "OWASP",
+  "license": "CC BY-SA 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Les dix risques de sécurité majeurs des applications web."
+ },
+ {
+  "title": "OWASP Cheat Sheet Series",
+  "canonicalUrl": "https://cheatsheetseries.owasp.org/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cybersécurité défensive",
+  "technologies": [
+   "Sécurité",
+   "Web"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "OWASP Foundation",
+  "sourceName": "OWASP",
+  "license": "CC BY-SA 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Fiches pratiques de sécurisation (auth, JWT, injection…)."
+ },
+ {
+  "title": "OWASP/CheatSheetSeries",
+  "canonicalUrl": "https://github.com/OWASP/CheatSheetSeries",
+  "resourceType": "REPOSITORY",
+  "category": "Cybersécurité défensive",
+  "technologies": [
+   "Sécurité"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "OWASP",
+  "sourceName": "GitHub",
+  "license": "CC BY-SA 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Sources des fiches OWASP."
+ },
+ {
+  "title": "PortSwigger Web Security Academy",
+  "canonicalUrl": "https://portswigger.net/web-security",
+  "resourceType": "COURSE",
+  "category": "Cybersécurité défensive",
+  "technologies": [
+   "Sécurité",
+   "Web"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 3000,
+  "publisher": "PortSwigger",
+  "sourceName": "PortSwigger",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Formation gratuite à la sécurité des applications web."
+ },
+ {
+  "title": "NIST Cybersecurity Framework",
+  "canonicalUrl": "https://www.nist.gov/cyberframework",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cybersécurité défensive",
+  "technologies": [
+   "Sécurité",
+   "Gouvernance"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 120,
+  "publisher": "NIST",
+  "sourceName": "NIST",
+  "license": "Domaine public",
+  "licenseStatus": "ALLOWED",
+  "description": "Cadre de référence pour gérer les risques cyber."
+ },
+ {
+  "title": "MITRE ATT&CK",
+  "canonicalUrl": "https://attack.mitre.org/",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cybersécurité défensive",
+  "technologies": [
+   "Sécurité",
+   "Threat Intelligence"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "MITRE",
+  "sourceName": "MITRE",
+  "license": "Licence MITRE ATT&CK",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Base de connaissances des tactiques et techniques adverses pour la défense."
+ },
+ {
+  "title": "CIS Controls",
+  "canonicalUrl": "https://www.cisecurity.org/controls",
+  "resourceType": "DOCUMENTATION",
+  "category": "Cybersécurité défensive",
+  "technologies": [
+   "Sécurité",
+   "Gouvernance"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": 120,
+  "publisher": "Center for Internet Security",
+  "sourceName": "CIS",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Contrôles de sécurité prioritaires."
+ },
+ {
+  "title": "JWT.io Introduction",
+  "canonicalUrl": "https://jwt.io/introduction",
+  "resourceType": "ARTICLE",
+  "category": "Cybersécurité défensive",
+  "technologies": [
+   "JWT",
+   "Sécurité"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 20,
+  "publisher": "Auth0 / Okta",
+  "sourceName": "jwt.io",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Introduction aux JSON Web Tokens."
+ },
+ {
+  "title": "Pro Git Book",
+  "canonicalUrl": "https://git-scm.com/book/en/v2",
+  "resourceType": "BOOK",
+  "category": "Outils développeur",
+  "technologies": [
+   "Git"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 900,
+  "publisher": "Scott Chacon, Ben Straub",
+  "sourceName": "git-scm",
+  "license": "CC BY-NC-SA 3.0",
+  "licenseStatus": "LIMITED_USE",
+  "description": "Livre de référence sur Git, librement accessible."
+ },
+ {
+  "title": "Visual Studio Code Docs",
+  "canonicalUrl": "https://code.visualstudio.com/docs",
+  "resourceType": "DOCUMENTATION",
+  "category": "Outils développeur",
+  "technologies": [
+   "VS Code"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 120,
+  "publisher": "Microsoft",
+  "sourceName": "VS Code",
+  "license": "CC BY 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Documentation de l'éditeur VS Code."
+ },
+ {
+  "title": "The Missing Semester of Your CS Education",
+  "canonicalUrl": "https://missing.csail.mit.edu/",
+  "resourceType": "COURSE",
+  "category": "Outils développeur",
+  "technologies": [
+   "Shell",
+   "Git",
+   "Vim"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 660,
+  "publisher": "MIT CSAIL",
+  "sourceName": "MIT",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseStatus": "LIMITED_USE",
+  "description": "Shell, Git, éditeurs, debugging et outils indispensables."
+ },
+ {
+  "title": "kamranahmedse/developer-roadmap",
+  "canonicalUrl": "https://github.com/kamranahmedse/developer-roadmap",
+  "resourceType": "REPOSITORY",
+  "category": "Outils développeur",
+  "technologies": [
+   "Roadmap"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "kamranahmedse",
+  "sourceName": "GitHub",
+  "license": "Propriétaire (voir licence)",
+  "licenseStatus": "TO_VERIFY",
+  "description": "Roadmaps interactives pour devenir développeur."
+ },
+ {
+  "title": "donnemartin/system-design-primer",
+  "canonicalUrl": "https://github.com/donnemartin/system-design-primer",
+  "resourceType": "REPOSITORY",
+  "category": "Outils développeur",
+  "technologies": [
+   "System Design",
+   "Architecture"
+  ],
+  "level": "ADVANCED",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "donnemartin",
+  "sourceName": "GitHub",
+  "license": "CC BY 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Apprendre à concevoir des systèmes à grande échelle."
+ },
+ {
+  "title": "jwasham/coding-interview-university",
+  "canonicalUrl": "https://github.com/jwasham/coding-interview-university",
+  "resourceType": "REPOSITORY",
+  "category": "Outils développeur",
+  "technologies": [
+   "Algorithms",
+   "Data Structures"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "jwasham",
+  "sourceName": "GitHub",
+  "license": "CC BY-SA 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Plan d'étude complet en informatique fondamentale."
+ },
+ {
+  "title": "practical-tutorials/project-based-learning",
+  "canonicalUrl": "https://github.com/practical-tutorials/project-based-learning",
+  "resourceType": "REPOSITORY",
+  "category": "Outils développeur",
+  "technologies": [
+   "Projects"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "practical-tutorials",
+  "sourceName": "GitHub",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Tutoriels de projets concrets classés par langage."
+ },
+ {
+  "title": "public-apis/public-apis",
+  "canonicalUrl": "https://github.com/public-apis/public-apis",
+  "resourceType": "REPOSITORY",
+  "category": "Outils développeur",
+  "technologies": [
+   "API"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "public-apis",
+  "sourceName": "GitHub",
+  "license": "MIT",
+  "licenseStatus": "ALLOWED",
+  "description": "Liste collective d'API publiques gratuites."
+ },
+ {
+  "title": "ripienaar/free-for-dev",
+  "canonicalUrl": "https://github.com/ripienaar/free-for-dev",
+  "resourceType": "REPOSITORY",
+  "category": "Outils développeur",
+  "technologies": [
+   "Cloud",
+   "Outils"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "ripienaar",
+  "sourceName": "GitHub",
+  "license": "Propriétaire (voir licence)",
+  "licenseStatus": "TO_VERIFY",
+  "description": "Services SaaS/PaaS gratuits pour développeurs."
+ },
+ {
+  "title": "Stack Overflow — Python questions",
+  "canonicalUrl": "https://stackoverflow.com/questions/tagged/python",
+  "resourceType": "ARTICLE",
+  "category": "Python",
+  "technologies": [
+   "Python"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Stack Exchange",
+  "sourceName": "Stack Exchange",
+  "license": "CC BY-SA 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Questions/réponses de la communauté sur Python."
+ },
+ {
+  "title": "Stack Overflow — Spring Boot questions",
+  "canonicalUrl": "https://stackoverflow.com/questions/tagged/spring-boot",
+  "resourceType": "ARTICLE",
+  "category": "Java",
+  "technologies": [
+   "Java",
+   "Spring Boot"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Stack Exchange",
+  "sourceName": "Stack Exchange",
+  "license": "CC BY-SA 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Questions/réponses de la communauté sur Spring Boot."
+ },
+ {
+  "title": "Stack Overflow — React questions",
+  "canonicalUrl": "https://stackoverflow.com/questions/tagged/reactjs",
+  "resourceType": "ARTICLE",
+  "category": "JavaScript",
+  "technologies": [
+   "React"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Stack Exchange",
+  "sourceName": "Stack Exchange",
+  "license": "CC BY-SA 4.0",
+  "licenseStatus": "ATTRIBUTION_REQUIRED",
+  "description": "Questions/réponses de la communauté sur React."
+ },
+ {
+  "title": "freeCodeCamp.org (chaîne YouTube)",
+  "canonicalUrl": "https://www.youtube.com/@freecodecamp",
+  "resourceType": "VIDEO",
+  "category": "Outils développeur",
+  "technologies": [
+   "Python",
+   "JavaScript",
+   "Machine Learning"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "freeCodeCamp",
+  "sourceName": "YouTube",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Cours vidéo complets et gratuits sur la programmation.",
+  "embedUrl": "https://www.youtube.com/embed/videoseries?list=UU8butISFwT-Wl7EV0hUK0BQ"
+ },
+ {
+  "title": "Fireship (chaîne YouTube)",
+  "canonicalUrl": "https://www.youtube.com/@Fireship",
+  "resourceType": "VIDEO",
+  "category": "JavaScript",
+  "technologies": [
+   "JavaScript",
+   "Cloud"
+  ],
+  "level": "INTERMEDIATE",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Fireship",
+  "sourceName": "YouTube",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Vidéos courtes et denses sur le développement web et le cloud.",
+  "embedUrl": "https://www.youtube.com/embed/videoseries?list=UUsBjURrPoezykLs9EqgamOA"
+ },
+ {
+  "title": "3Blue1Brown — Neural networks",
+  "canonicalUrl": "https://www.3blue1brown.com/topics/neural-networks",
+  "resourceType": "VIDEO",
+  "category": "Data & IA",
+  "technologies": [
+   "Deep Learning",
+   "Mathématiques"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": 120,
+  "publisher": "3Blue1Brown",
+  "sourceName": "3Blue1Brown",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Explications visuelles des réseaux de neurones."
+ },
+ {
+  "title": "StatQuest with Josh Starmer (chaîne YouTube)",
+  "canonicalUrl": "https://www.youtube.com/@statquest",
+  "resourceType": "VIDEO",
+  "category": "Data & IA",
+  "technologies": [
+   "Machine Learning",
+   "Statistiques"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Josh Starmer",
+  "sourceName": "YouTube",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Statistiques et ML expliqués simplement.",
+  "embedUrl": "https://www.youtube.com/embed/videoseries?list=UUtYLUTtgS3k1Fg4y5tAhLbw"
+ },
+ {
+  "title": "TechWorld with Nana (chaîne YouTube)",
+  "canonicalUrl": "https://www.youtube.com/@TechWorldwithNana",
+  "resourceType": "VIDEO",
+  "category": "Cloud & DevOps",
+  "technologies": [
+   "Docker",
+   "Kubernetes",
+   "CI/CD"
+  ],
+  "level": "BEGINNER",
+  "language": "en",
+  "estimatedDuration": null,
+  "publisher": "Nana Janashia",
+  "sourceName": "YouTube",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Tutoriels DevOps : Docker, Kubernetes, CI/CD.",
+  "embedUrl": "https://www.youtube.com/embed/videoseries?list=UUdngmbVKX1Tgre699-XLlUA"
+ },
+ {
+  "title": "Grafikart (chaîne YouTube, FR)",
+  "canonicalUrl": "https://www.youtube.com/@grafikart",
+  "resourceType": "VIDEO",
+  "category": "JavaScript",
+  "technologies": [
+   "JavaScript",
+   "PHP",
+   "CSS"
+  ],
+  "level": "BEGINNER",
+  "language": "fr",
+  "estimatedDuration": null,
+  "publisher": "Grafikart",
+  "sourceName": "YouTube",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Tutoriels de développement web en français.",
+  "embedUrl": "https://www.youtube.com/embed/videoseries?list=UUj_iGliGCkLcHSZ8eqVNPDQ"
+ },
+ {
+  "title": "Machine Learnia (chaîne YouTube, FR)",
+  "canonicalUrl": "https://www.youtube.com/@MachineLearnia",
+  "resourceType": "VIDEO",
+  "category": "Data & IA",
+  "technologies": [
+   "Python",
+   "Machine Learning"
+  ],
+  "level": "BEGINNER",
+  "language": "fr",
+  "estimatedDuration": null,
+  "publisher": "Guillaume Saint-Cirgue",
+  "sourceName": "YouTube",
+  "license": "Licence YouTube standard",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Machine learning et Python en français.",
+  "embedUrl": "https://www.youtube.com/embed/videoseries?list=UUmpptkXu8iIFe6kfDK5o7VQ"
+ },
+ {
+  "title": "OpenClassrooms — Cours informatique (FR)",
+  "canonicalUrl": "https://openclassrooms.com/fr/courses",
+  "resourceType": "COURSE",
+  "category": "Outils développeur",
+  "technologies": [
+   "Python",
+   "Java",
+   "JavaScript"
+  ],
+  "level": "BEGINNER",
+  "language": "fr",
+  "estimatedDuration": null,
+  "publisher": "OpenClassrooms",
+  "sourceName": "OpenClassrooms",
+  "license": "Propriétaire",
+  "licenseStatus": "LINK_ONLY",
+  "description": "Cours en ligne en français sur le développement et la data."
+ }
+]

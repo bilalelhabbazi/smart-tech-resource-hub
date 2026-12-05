@@ -1,0 +1,4 @@
+:root { color-scheme: light; }
+body { margin: 0; }
+a { color: #2b3a67; }
+:focus-visible { outline: 3px solid #0f9d8a; outline-offset: 2px; }

@@ -1,0 +1,3 @@
+title,description,url,type,category,technologies,level,language,duration,author,publisher,published_at,license,license_status,tags,source,external_id
+"FastAPI — Tutorial User Guide","Tutoriel pas à pas de FastAPI.",https://fastapi.tiangolo.com/tutorial/,DOCUMENTATION,Python,FastAPI;Python,BEGINNER,en,180,,FastAPI,,MIT,ALLOWED,api;web,FastAPI Docs,
+"PostgreSQL — Indexes","Chapitre officiel sur les index.",https://www.postgresql.org/docs/current/indexes.html,DOCUMENTATION,Bases de données,PostgreSQL;SQL,INTERMEDIATE,en,60,,PostgreSQL Global Development Group,,PostgreSQL License,ALLOWED,performance,PostgreSQL Docs,

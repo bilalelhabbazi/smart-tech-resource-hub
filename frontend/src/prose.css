@@ -1,0 +1,26 @@
+/* Rendu des contenus intégrés (documentation, README) — inspiré des feuilles « markdown » sobres */
+.sth-prose { font-size: 16px; line-height: 1.6; color: #2b2d33; word-wrap: break-word; }
+.sth-prose > *:first-child { margin-top: 0 !important; }
+.sth-prose h1, .sth-prose h2 { padding-bottom: .3em; border-bottom: 1px solid #d8dee4; }
+.sth-prose h1 { font-size: 2em; } .sth-prose h2 { font-size: 1.5em; } .sth-prose h3 { font-size: 1.25em; }
+.sth-prose h1, .sth-prose h2, .sth-prose h3, .sth-prose h4 { margin: 24px 0 16px; font-weight: 600; line-height: 1.25; }
+.sth-prose p, .sth-prose ul, .sth-prose ol, .sth-prose table, .sth-prose pre, .sth-prose blockquote, .sth-prose dl { margin: 0 0 16px; }
+.sth-prose ul, .sth-prose ol { padding-left: 2em; }
+.sth-prose a { color: #037dbc; text-decoration: none; } .sth-prose a:hover { text-decoration: underline; }
+.sth-prose a[data-reader], .sth-prose a[data-repo-path] { cursor: pointer; }
+.sth-prose img { max-width: 100%; height: auto; box-sizing: content-box; }
+.sth-prose code { padding: .2em .4em; font-size: 85%; background: rgba(129,139,152,.12); border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+.sth-prose pre { padding: 16px; overflow: auto; font-size: 85%; line-height: 1.45; background: #f6f8fa; border-radius: 6px; }
+.sth-prose pre code { padding: 0; background: transparent; font-size: 100%; }
+.sth-prose blockquote { padding: 0 1em; color: #6b717c; border-left: .25em solid #d0d7de; }
+.sth-prose table { border-collapse: collapse; display: block; width: max-content; max-width: 100%; overflow: auto; }
+.sth-prose th, .sth-prose td { padding: 6px 13px; border: 1px solid #d0d7de; }
+.sth-prose tr:nth-child(2n) { background: #f6f8fa; }
+.sth-prose hr { height: .25em; margin: 24px 0; background: #d0d7de; border: 0; }
+.sth-prose dt { font-weight: 600; } .sth-prose dd { margin-left: 16px; }
+
+.sth-code { display: grid; grid-template-columns: auto 1fr; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px; line-height: 20px; overflow: auto; }
+.sth-code .ln { padding: 0 12px; text-align: right; color: #8c959f; user-select: none; border-right: 1px solid #d8dee4; }
+.sth-code .src { padding: 0 16px; white-space: pre; }

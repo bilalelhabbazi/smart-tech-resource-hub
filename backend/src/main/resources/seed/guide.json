@@ -1,0 +1,54 @@
+{
+ "levels": [
+  {
+   "level": "Débutant",
+   "expectations": "Comprendre les concepts, installer les outils, réaliser des exercices guidés",
+   "deliverables": "Mini-projets, scripts simples, CRUD, dashboards de base",
+   "howToProgress": "Documentation officielle, tutoriels, exercices"
+  },
+  {
+   "level": "Intermédiaire",
+   "expectations": "Construire des applications complètes, intégrer des services, tester et déployer",
+   "deliverables": "Projet portfolio, API sécurisée, pipeline de données, CI/CD",
+   "howToProgress": "Projets réels, tests, code review"
+  },
+  {
+   "level": "Avancé",
+   "expectations": "Concevoir des architectures robustes, optimiser, sécuriser et exploiter à l'échelle",
+   "deliverables": "Architecture distribuée, haute disponibilité, MLOps/DevSecOps, observabilité",
+   "howToProgress": "Production, incidents, optimisation, mentorat"
+  },
+  {
+   "level": "Expert / Recherche",
+   "expectations": "Contribuer à des architectures ou méthodes complexes et à l'innovation",
+   "deliverables": "Recherche, publications, systèmes à grande échelle, expertise spécialisée",
+   "howToProgress": "Recherche appliquée, standards, contributions open source"
+  }
+ ],
+ "notes": [
+  {
+   "topic": "Portée",
+   "note": "Catalogue transversal des principaux domaines et familles technologiques de l'informatique. Il ne prétend pas lister chaque produit existant."
+  },
+  {
+   "topic": "Actualisation",
+   "note": "Les produits, versions, offres cloud et certifications évoluent. Vérifier les pages officielles avant un choix de formation ou d'achat."
+  },
+  {
+   "topic": "Niveaux",
+   "note": "Les niveaux sont indicatifs et dépendent du contexte, de l'expérience et de la profondeur attendue."
+  },
+  {
+   "topic": "Choix d'une spécialité",
+   "note": "Comparer les missions quotidiennes, les prérequis, les projets réalisables et les offres d'emploi locales avant de choisir."
+  },
+  {
+   "topic": "Technologie vs métier",
+   "note": "Une technologie est un outil ou une plateforme; un métier combine plusieurs compétences, responsabilités et expériences."
+  },
+  {
+   "topic": "Sécurité",
+   "note": "Les outils de sécurité offensive doivent être utilisés uniquement sur des systèmes dont on possède l'autorisation explicite."
+  }
+ ]
+}

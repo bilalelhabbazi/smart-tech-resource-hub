@@ -1,0 +1,118 @@
+server:
+  port: 8080
+  shutdown: graceful
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: sth-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/sth}
+    username: ${DB_USER:sth}
+    password: ${DB_PASSWORD:sth_dev_password}
+    hikari:
+      maximum-pool-size: 15
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none   # le schéma est géré exclusivement par Flyway
+    properties:
+      hibernate:
+        jdbc.time_zone: UTC
+        default_batch_fetch_size: 50
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      timeout: 2s
+  cache:
+    type: redis
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP:localhost:29092}
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+      acks: all
+      properties:
+        enable.idempotence: true
+        max.block.ms: 3000
+    consumer:
+      group-id: sth-event-persister
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    listener:
+      auto-startup: ${KAFKA_ENABLED:false}
+    admin:
+      # Kafka absent (profil core) : ne jamais bloquer le démarrage de l'API
+      auto-create: ${KAFKA_ENABLED:false}
+      fail-fast: false
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics
+  endpoint:
+    health:
+      probes:
+        enabled: true
+  health:
+    redis:
+      enabled: true
+    kafka:
+      enabled: ${KAFKA_ENABLED:false}
+  metrics:
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+    tags:
+      application: sth-backend
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:dev-only-secret-change-me-dev-only-secret-change-me}
+    expiration-minutes: ${JWT_EXPIRATION_MINUTES:1440}
+  cors-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:3000}
+  admin:
+    email: ${ADMIN_EMAIL:admin@sth.local}
+    password: ${ADMIN_PASSWORD:}
+  seed:
+    enabled: ${SEED_ENABLED:true}
+  kafka:
+    enabled: ${KAFKA_ENABLED:false}
+    events-topic: sth.user-events
+    ingestion-topic: sth.ingestion
+  ml:
+    url: ${ML_SERVICE_URL:http://localhost:8000}
+    internal-token: ${ML_INTERNAL_TOKEN:change-me-internal}
+    timeout-ms: 1500
+    # Seuils de disponibilité des données pour le mode AUTOMATIQUE
+    min-interactions-collab: 500
+    min-users-collab: 30
+  connectors:
+    github-token: ${GITHUB_TOKEN:}
+    youtube-api-key: ${YOUTUBE_API_KEY:}
+  rate-limit:
+    auth-per-minute: 20
+    events-per-minute: 240
+  privacy:
+    event-retention-days: 365
+logging:
+  level:
+    ma.isga.sth: INFO
+    org.apache.kafka: WARN

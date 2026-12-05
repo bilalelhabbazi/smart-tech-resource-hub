@@ -1,0 +1,23 @@
+groups:
+  - name: sth-alerts
+    rules:
+      - alert: BackendDown
+        expr: up{job="backend"} == 0
+        for: 1m
+        labels: { severity: critical }
+        annotations: { summary: "Le backend Spring Boot ne répond plus" }
+      - alert: MlServiceDown
+        expr: up{job="ml-service"} == 0
+        for: 2m
+        labels: { severity: warning }
+        annotations: { summary: "Le service ML est indisponible — repli popularité côté backend" }
+      - alert: HighApiLatencyP95
+        expr: histogram_quantile(0.95, sum(rate(http_server_requests_seconds_bucket{job="backend"}[5m])) by (le)) > 0.8
+        for: 5m
+        labels: { severity: warning }
+        annotations: { summary: "Latence p95 des API > 800 ms" }
+      - alert: RecommendationFallbackRate
+        expr: sum(rate(sth_recommendation_fallback_total[10m])) / clamp_min(sum(rate(sth_recommendation_requests_total[10m])), 1e-9) > 0.2
+        for: 10m
+        labels: { severity: warning }
+        annotations: { summary: "Plus de 20 % des recommandations utilisent le repli" }

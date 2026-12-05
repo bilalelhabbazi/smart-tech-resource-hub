@@ -1,0 +1,32 @@
+@startuml sequence-recommendation
+autonumber
+actor Utilisateur
+participant "React" as FE
+participant "Spring Boot API" as BE
+database PostgreSQL as PG
+database Redis as RD
+participant "Service ML (FastAPI)" as ML
+queue Kafka as K
+
+Utilisateur -> FE : ouvre l'accueil
+FE -> BE : GET /api/recommendations?slot=for-you (JWT)
+BE -> PG : configuration du slot (mode, modèle, version)
+BE -> PG : versions VALIDÉES + NDCG@10 (mode AUTO)
+BE -> PG : exclusions (favoris, vus récemment)
+alt slot non personnalisé (populaires, tendances, par technologie)
+  BE -> RD : cache reco-global
+end
+BE -> ML : POST /recommend {userId, model, version, topN, params}
+ML -> PG : données live (TTL) : catalogue, interactions, préférences
+ML -> ML : candidats → scores → reclassement (fraîcheur, MMR, filtres)
+ML --> BE : items + raisons
+alt service ML indisponible / liste vide
+  BE -> BE : repli (modèle par défaut, puis popularité locale)
+end
+BE -> PG : recommendation_impressions (requestId, modèle, version, liste)
+BE --> FE : {requestId, model, version, items}
+Utilisateur -> FE : clic sur une carte
+FE -> BE : POST /api/events {RECO_CLICK, requestId, position}
+BE -> K : publish sth.user-events
+K -> BE : consommateur → validation → user_events + recommendation_clicks
+@enduml

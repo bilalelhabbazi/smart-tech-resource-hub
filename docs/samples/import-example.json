@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Docker — Multi-stage builds",
+    "description": "Réduire la taille des images avec les builds multi-étapes.",
+    "canonicalUrl": "https://docs.docker.com/build/building/multi-stage/",
+    "resourceType": "DOCUMENTATION",
+    "category": "Cloud & DevOps",
+    "technologies": ["Docker"],
+    "level": "INTERMEDIATE",
+    "language": "en",
+    "estimatedDuration": 30,
+    "publisher": "Docker",
+    "license": "Apache-2.0",
+    "licenseStatus": "ALLOWED",
+    "sourceName": "Docker Docs",
+    "tags": ["images", "optimisation"]
+  }
+]
