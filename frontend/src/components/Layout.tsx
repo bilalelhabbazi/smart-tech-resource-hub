@@ -116,7 +116,9 @@ export default function Layout() {
                   <Divider />
                   <MenuItem onClick={() => { setAnchor(null); nav('/me') }}>Mon espace</MenuItem>
                   <MenuItem onClick={() => { setAnchor(null); nav('/onboarding') }}>Préférences</MenuItem>
+                  <MenuItem onClick={() => { setAnchor(null); nav('/guide') }}>Guide d'utilisation</MenuItem>
                   {user.role === 'ADMIN' && <MenuItem onClick={() => { setAnchor(null); nav('/admin') }}>Administration</MenuItem>}
+                  {user.role === 'ADMIN' && <MenuItem onClick={() => { setAnchor(null); nav('/admin/guide') }}>Guide de l'administrateur</MenuItem>}
                   <Divider />
                   <MenuItem onClick={() => { setAnchor(null); logout(); nav('/') }}>Se déconnecter</MenuItem>
                 </Menu>
@@ -170,7 +172,7 @@ export default function Layout() {
               </Typography>
             </Box>
             <FooterCol title="Explorer" links={[['/domains', 'Domaines'], ['/careers', 'Métiers'], ['/catalog', 'Catalogue']]} />
-            <FooterCol title="Compte" links={user ? [['/me', 'Mon espace'], ['/onboarding', 'Préférences']] : [['/login', 'Connexion'], ['/register', 'Inscription']]} />
+            <FooterCol title="Compte" links={user ? [['/me', 'Mon espace'], ['/onboarding', 'Préférences'], ['/guide', "Guide d'utilisation"]] : [['/login', 'Connexion'], ['/register', 'Inscription']]} />
           </Box>
           <Box sx={{ borderTop: '1px solid rgba(255,255,255,.12)' }}>
             <Box sx={{ maxWidth: 1240, mx: 'auto', px: { xs: 2, md: 4 }, py: 2, fontSize: 12 }}>

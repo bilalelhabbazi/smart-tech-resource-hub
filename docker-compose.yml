@@ -79,7 +79,7 @@ services:
       JWT_SECRET: ${JWT_SECRET:?Définir JWT_SECRET dans .env}
       ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@sth.local}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Définir ADMIN_PASSWORD dans .env}
-      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000,http://localhost:3002,http://localhost:5173}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000,http://localhost:3002,http://localhost:5173,https://*.trycloudflare.com}
       GITHUB_TOKEN: ${GITHUB_TOKEN:-}
       YOUTUBE_API_KEY: ${YOUTUBE_API_KEY:-}
       ML_INTERNAL_TOKEN: ${ML_INTERNAL_TOKEN:-change-me-internal}

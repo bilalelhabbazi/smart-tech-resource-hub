@@ -1,0 +1,157 @@
+{
+  "title": "Guide de l'administrateur",
+  "audience": "ADMIN",
+  "intro": "Gérer le catalogue, piloter le moteur de recommandation, superviser les modèles et exploiter la plateforme. Ce guide n'est visible que par les comptes administrateurs.",
+  "sections": [
+    {
+      "id": "acces",
+      "title": "Accès et rôles",
+      "summary": "Deux rôles : USER (consultation) et ADMIN (tout ce qui suit). L'espace d'administration est protégé côté serveur.",
+      "steps": [
+        "Le premier compte administrateur est créé au démarrage à partir de ADMIN_EMAIL et ADMIN_PASSWORD (fichier .env).",
+        "Connectez-vous avec ce compte, puis changez le mot de passe s'il est faible.",
+        "Ouvrez « Administration » dans la barre de navigation ; le menu de gauche regroupe Contenu, Recommandation, Accès et Aide.",
+        "Pour donner les droits à quelqu'un : Utilisateurs & audit → « Promouvoir admin »."
+      ],
+      "tips": ["Gardez au moins deux administrateurs actifs pour ne jamais perdre l'accès."]
+    },
+    {
+      "id": "tableau-de-bord",
+      "title": "Lire le tableau de bord",
+      "summary": "Une vue d'ensemble actualisée toutes les 2 minutes.",
+      "items": [
+        { "term": "Utilisateurs", "text": "Inscrits, nouveaux sur 7 jours, actifs sur 7 et 30 jours." },
+        { "term": "Recherches", "text": "Volume sur 7 jours et recherches sans résultat : ce sont les manques du catalogue à combler en priorité." },
+        { "term": "Visionnage vidéo", "text": "Minutes regardées, taux de complétion (vidéos vues à 90 % ou plus), position moyenne atteinte, pauses et déplacements." },
+        { "term": "Performance des recommandations", "text": "Par liste et par modèle sur 30 jours : listes et items affichés, clics, taux de clic (CTR), replis et latence moyenne." },
+        { "term": "Qualité des données", "text": "Ressources sans description suffisante, sans technologie, en attente de validation, avec un lien indisponible ou une licence à vérifier." }
+      ]
+    },
+    {
+      "id": "ressources",
+      "title": "Gérer les ressources",
+      "summary": "Créer, corriger, publier ou retirer une ressource, à l'unité ou par import.",
+      "steps": [
+        "Ressources → filtrez par recherche, statut ou type ; la colonne licence signale celles à vérifier.",
+        "« Nouvelle ressource » : titre, URL canonique, type, catégorie (sous-domaine), technologies séparées par des virgules, niveau, langue, durée, auteur, éditeur, licence et statut de licence.",
+        "Pour une vidéo, renseignez l'URL du lecteur intégré (https://www.youtube.com/embed/…) afin qu'elle soit lue dans la plateforme.",
+        "Cochez « Publier directement » pour la rendre visible ; sinon elle reste « en revue ».",
+        "Import en masse : choisissez un fichier CSV ou JSON, lancez d'abord « Simuler » (aucune écriture), lisez le rapport, puis « Importer »."
+      ],
+      "items": [
+        { "term": "ALLOWED", "text": "Licence ouverte : lecture intégrée." },
+        { "term": "ATTRIBUTION_REQUIRED", "text": "Lecture intégrée avec auteur et licence affichés (renseignez le champ Attribution)." },
+        { "term": "LIMITED_USE", "text": "Lecture intégrée, usage non commercial uniquement." },
+        { "term": "LINK_ONLY", "text": "Jamais reproduit : seul le lien vers la source est proposé." },
+        { "term": "TO_VERIFY", "text": "Licence inconnue : à trancher avant de l'autoriser en lecture intégrée." }
+      ],
+      "tips": [
+        "Les doublons sont détectés par l'URL normalisée : une même page ne peut pas être importée deux fois.",
+        "Des fichiers d'exemple sont fournis dans docs/samples (import-example.csv et import-example.json).",
+        "En cas de doute sur une licence, choisissez LINK_ONLY."
+      ]
+    },
+    {
+      "id": "taxonomie",
+      "title": "Taxonomie et sources",
+      "summary": "Catégories, technologies et connecteurs qui alimentent le catalogue.",
+      "steps": [
+        "Taxonomie & sources → ajoutez une catégorie ou une technologie ; le compteur indique le nombre de ressources rattachées.",
+        "Créez une source de type connecteur (GitHub, YouTube ou Stack Exchange) avec sa requête de synchronisation, son quota par synchro et son intervalle en heures.",
+        "« Simuler » montre ce qui serait importé ; « Synchroniser » importe réellement.",
+        "Activez « Synchronisation planifiée » pour des mises à jour automatiques."
+      ],
+      "tips": [
+        "GitHub et YouTube nécessitent GITHUB_TOKEN et YOUTUBE_API_KEY dans .env (redémarrez le backend après modification).",
+        "Renseignez l'URL des conditions d'utilisation de chaque source : elle sert de preuve de conformité."
+      ]
+    },
+    {
+      "id": "imports-liens",
+      "title": "Imports et vérification des liens",
+      "summary": "Le journal des imports et le contrôle des liens morts.",
+      "steps": [
+        "Imports & liens → chaque import affiche ressources trouvées, créées, doublons et erreurs ; « Journal » donne le détail ligne par ligne.",
+        "« Vérifier 50 liens » contrôle 50 ressources jamais vérifiées ou vérifiées il y a plus de 7 jours, les plus anciennes d'abord ; recommencez jusqu'à couvrir tout le catalogue.",
+        "Une page qui répond 404 ou 410 est marquée indisponible ; corrigez l'URL ou retirez la ressource."
+      ],
+      "tips": ["Avec le profil complet, Prefect vérifie aussi 200 liens chaque nuit à 02:30."]
+    },
+    {
+      "id": "moteur",
+      "title": "Piloter le moteur de recommandation",
+      "summary": "Chaque emplacement de la page d'accueil (Pour vous, Similaires, Populaires, Tendances, Par technologie, Nouveautés, Continuer) se règle séparément.",
+      "items": [
+        { "term": "Par défaut", "text": "Le modèle par défaut de l'emplacement. Le choix le plus sûr." },
+        { "term": "Manuel", "text": "Vous imposez un modèle et une version précise (utile pour une démonstration ou un test A/B manuel)." },
+        { "term": "Automatique", "text": "Le meilleur modèle validé et compatible est choisi ; à défaut, retour au modèle par défaut." }
+      ],
+      "steps": [
+        "Moteur → choisissez l'emplacement, puis le mode de sélection.",
+        "Réglez si besoin Top-N, seuil minimal de score, fenêtre temporelle, exclusion des vues récentes et, pour l'hybride, le poids des signaux (contenu, collaboratif, popularité).",
+        "Indiquez la raison du changement : elle est journalisée dans « Historique des changements ».",
+        "Vérifiez « Modèle effectif » : c'est ce qui est réellement servi."
+      ],
+      "tips": ["Si le service ML tombe, la plateforme bascule seule sur la popularité calculée en base : aucune page ne reste vide."]
+    },
+    {
+      "id": "modeles",
+      "title": "Modèles et MLOps",
+      "summary": "Entraîner, comparer, valider et retirer des versions de modèles.",
+      "steps": [
+        "Modèles & MLOps → « Entraîner et évaluer » : choisissez les modèles puis « Lancer » (jusqu'à 15 minutes).",
+        "Gardez « Valider automatiquement si la porte de qualité est franchie » pour ne mettre en service que les versions meilleures que la référence.",
+        "Dans le registre, comparez NDCG@10, P@10, R@10, MAP@10, couverture, diversité et nouveauté ; « Détails » montre les paramètres et la traçabilité.",
+        "Agissez sur une version : « Valider », « Rejeter », « Archiver » ou « Référence »."
+      ],
+      "items": [
+        { "term": "Porte de qualité", "text": "Une version est validée si son NDCG@10 atteint au moins 95 % de celui de la popularité, sur au moins 10 utilisateurs de test." },
+        { "term": "MLflow (port 5000)", "text": "Historique de chaque entraînement : paramètres, métriques et fichiers du modèle." },
+        { "term": "Prefect (port 4200)", "text": "Réentraînement toutes les 6 h s'il y a au moins 200 nouvelles interactions, détection de dérive chaque jour à 07:00." }
+      ],
+      "tips": ["Les modèles collaboratifs (item_cf, als) ont besoin de plusieurs utilisateurs aux goûts proches : sans cela, ils échouent à la porte de qualité, c'est normal."]
+    },
+    {
+      "id": "utilisateurs",
+      "title": "Utilisateurs et audit",
+      "summary": "Gérer les comptes et retrouver qui a fait quoi.",
+      "steps": [
+        "Utilisateurs & audit → recherchez un compte par e-mail ou nom.",
+        "« Promouvoir admin » / « Retirer admin » change le rôle ; « Désactiver » bloque la connexion sans supprimer les données.",
+        "Le journal d'audit liste chaque action d'administration : date, auteur, action, cible et détails."
+      ],
+      "tips": [
+        "Réinitialisation de mot de passe : l'e-mail n'est pas configuré ; le lien (valable 30 minutes) apparaît dans les journaux du backend (docker compose logs backend). Transmettez-le à l'utilisateur par un canal sûr."
+      ]
+    },
+    {
+      "id": "exploitation",
+      "title": "Exploitation technique",
+      "summary": "Les commandes et consoles utiles au quotidien (depuis le dossier du projet).",
+      "items": [
+        { "term": "Démarrer tout", "text": "docker compose --profile full up -d --build" },
+        { "term": "État des services", "text": "docker compose ps · journaux : docker compose logs backend --since 10m" },
+        { "term": "Consoles", "text": "Grafana 3001 · Prometheus 9090 · MLflow 5000 · Prefect 4200 · Kafka UI 8085 · API (Swagger) 8080/swagger-ui.html" },
+        { "term": "Réentraîner", "text": "docker compose exec ml-service python -m app.scripts.train_all --auto-approve" },
+        { "term": "Comptes démo", "text": "docker compose exec ml-service python -m app.scripts.demo_users (création) · --purge (suppression) ; mot de passe Demo@2026" },
+        { "term": "Sauvegarder la base", "text": "docker compose exec postgres pg_dump -U sth sth > sauvegarde.sql (remplacez sth par POSTGRES_USER et POSTGRES_DB si vous les avez changés)" },
+        { "term": "Accès externe", "text": "docker run --rm cloudflare/cloudflared:latest tunnel --no-autoupdate --protocol http2 --url http://host.docker.internal:3002" }
+      ],
+      "tips": [
+        "Ne publiez jamais .env (mots de passe, JWT_SECRET) ; il est exclu de Git.",
+        "Avant un accès public, supprimez les comptes démo et ne laissez exposé que le port 3002."
+      ]
+    },
+    {
+      "id": "conformite",
+      "title": "Règles de conformité",
+      "summary": "Ce qu'un administrateur doit respecter en ajoutant ou en exploitant des contenus.",
+      "items": [
+        { "term": "Licences", "text": "Ne passez une ressource en lecture intégrée que si sa licence le permet ; LIMITED_USE (licences NC) exclut tout usage commercial." },
+        { "term": "Vidéos YouTube", "text": "Lecture par le lecteur officiel uniquement : pas de téléchargement, pas de paiement pour voir une vidéo, pas de publicité dans ou sur le lecteur." },
+        { "term": "Données personnelles", "text": "Les interactions servent au profilage des recommandations : avant une ouverture au public au Maroc, une démarche auprès de la CNDP (loi 09-08) est nécessaire." },
+        { "term": "Traçabilité", "text": "Chaque changement de configuration demande une raison ; chaque action d'administration est journalisée." }
+      ]
+    }
+  ]
+}

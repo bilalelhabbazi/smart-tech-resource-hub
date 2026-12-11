@@ -1,6 +1,8 @@
 server:
   port: 8080
   shutdown: graceful
+  # derrière nginx / tunnel : respecter X-Forwarded-Proto/Host (origine https correcte)
+  forward-headers-strategy: framework
   error:
     include-message: always
 

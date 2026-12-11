@@ -8,6 +8,7 @@ import { NotifyProvider } from './context/Notify'
 import { ForgotPasswordPage, LoginPage, RegisterPage, ResetPasswordPage } from './pages/AuthPages'
 import CareersPage from './pages/CareersPage'
 import CatalogPage from './pages/CatalogPage'
+import GuidePage from './pages/GuidePage'
 import DomainsPage, { DomainPage } from './pages/DomainsPage'
 import HomePage from './pages/HomePage'
 import MePage from './pages/MePage'
@@ -24,6 +25,7 @@ const AdminRecoConfig = lazy(() => import('./pages/admin/AdminRecoConfig'))
 const AdminResources = lazy(() => import('./pages/admin/AdminResources'))
 const AdminTaxonomy = lazy(() => import('./pages/admin/AdminTaxonomy'))
 const AdminUsers = lazy(() => import('./pages/admin/AdminUsers'))
+const AdminGuide = lazy(() => import('./pages/admin/AdminGuide'))
 
 export default function App() {
   return (
@@ -46,6 +48,7 @@ export default function App() {
                 <Route path="reset-password" element={<ResetPasswordPage />} />
                 <Route path="onboarding" element={<RequireAuth><OnboardingPage /></RequireAuth>} />
                 <Route path="me" element={<RequireAuth><MePage /></RequireAuth>} />
+                <Route path="guide" element={<RequireAuth><GuidePage /></RequireAuth>} />
                 <Route path="admin" element={<RequireAuth admin><Suspense fallback={<Box sx={{ py: 8, display: 'grid', placeItems: 'center' }}><CircularProgress /></Box>}><AdminLayout /></Suspense></RequireAuth>}>
                   <Route index element={<AdminDashboard />} />
                   <Route path="resources" element={<AdminResources />} />
@@ -54,6 +57,7 @@ export default function App() {
                   <Route path="models" element={<AdminModels />} />
                   <Route path="jobs" element={<AdminJobs />} />
                   <Route path="users" element={<AdminUsers />} />
+                  <Route path="guide" element={<AdminGuide />} />
                 </Route>
                 <Route path="*" element={<Navigate to="/" replace />} />
               </Route>

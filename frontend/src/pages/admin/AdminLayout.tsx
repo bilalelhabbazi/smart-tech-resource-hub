@@ -9,6 +9,7 @@ const GROUPS: [string, [string, string][]][] = [
   ['Contenu', [['/admin/resources', 'Ressources'], ['/admin/taxonomy', 'Taxonomie & sources'], ['/admin/jobs', 'Imports & liens']]],
   ['Recommandation', [['/admin/recommendation', 'Moteur'], ['/admin/models', 'Modèles & MLOps']]],
   ['Accès', [['/admin/users', 'Utilisateurs & audit']]],
+  ['Aide', [['/admin/guide', "Guide de l'administrateur"]]],
 ]
 
 /** Mise en page « paramètres » : navigation latérale groupée, indicateur bleu sur l'élément actif. */

@@ -1,0 +1,125 @@
+{
+  "title": "Guide de l'utilisateur",
+  "audience": "USER",
+  "intro": "Tout ce qu'il faut pour trouver les bonnes ressources, apprendre dans la plateforme et obtenir des recommandations adaptées à votre métier.",
+  "sections": [
+    {
+      "id": "premiers-pas",
+      "title": "Premiers pas",
+      "summary": "Trois minutes pour configurer votre profil : les recommandations en dépendent dès le premier jour.",
+      "steps": [
+        "Créez un compte depuis « Inscription » (nom, e-mail, mot de passe), puis connectez-vous.",
+        "Ouvrez « Préférences » (menu de votre avatar, en haut à droite).",
+        "Choisissez le métier visé : ses technologies clés sont ajoutées automatiquement.",
+        "Ajustez vos technologies (jusqu'à 30), votre niveau et les langues des contenus (français, anglais).",
+        "Enregistrez : la page d'accueil affiche aussitôt une sélection adaptée."
+      ],
+      "tips": [
+        "Vous pouvez changer de métier à tout moment : vos recommandations suivent.",
+        "La page « Métiers » décrit chaque métier et propose un parcours de sous-domaines ; le bouton « Choisir ce métier » remplit vos préférences."
+      ],
+      "links": [{ "label": "Ouvrir mes préférences", "to": "/onboarding" }, { "label": "Voir les métiers", "to": "/careers" }]
+    },
+    {
+      "id": "trouver",
+      "title": "Trouver des ressources",
+      "summary": "Trois portes d'entrée : la recherche, les domaines et le catalogue filtré.",
+      "steps": [
+        "Tapez un mot-clé dans la barre de recherche (raccourci : touche « / ») ou dans la grande barre de la bannière.",
+        "Explorez « Domaines » : 17 domaines et les fondamentaux, chacun découpé en sous-domaines avec leurs langages, frameworks, outils et métiers associés.",
+        "Dans le « Catalogue », combinez les filtres : domaine puis sous-domaine, type, technologies, niveau, langue et durée.",
+        "Triez par pertinence, date, titre ou durée."
+      ],
+      "items": [
+        { "term": "Cours", "text": "Parcours d'apprentissage structurés." },
+        { "term": "Documentation", "text": "Documentation officielle d'un langage, d'un framework ou d'un outil." },
+        { "term": "Dépôt", "text": "Projet GitHub : code, exemples, listes de ressources." },
+        { "term": "Vidéo", "text": "Cours vidéo, lu dans la plateforme." },
+        { "term": "Certification", "text": "Page officielle d'une certification (programme, examen, prérequis)." }
+      ],
+      "tips": ["Le badge « Dans la plateforme » indique une ressource consultable sans quitter le site."],
+      "links": [{ "label": "Explorer les domaines", "to": "/domains" }, { "label": "Ouvrir le catalogue", "to": "/catalog" }]
+    },
+    {
+      "id": "consulter",
+      "title": "Consulter une ressource",
+      "summary": "La fiche d'une ressource affiche le contenu dans la plateforme quand la licence le permet, sinon un lien vers la source.",
+      "items": [
+        { "term": "Vidéo", "text": "Lecture dans le lecteur YouTube officiel intégré. Le temps réellement regardé est compté dans votre progression." },
+        { "term": "Documentation", "text": "Lecture intégrée pour les licences ouvertes ; les liens internes de la documentation restent dans le lecteur." },
+        { "term": "Dépôt GitHub", "text": "Explorateur intégré : README, arborescence et fichiers, sans quitter la page." },
+        { "term": "Lien uniquement", "text": "Contenu dont la licence n'autorise pas la reproduction : utilisez « Ouvrir la source »." }
+      ],
+      "steps": [
+        "« Ouvrir la source » ouvre le site d'origine dans un nouvel onglet (dans l'onglet courant si votre navigateur bloque les nouveaux onglets).",
+        "Le bouton « Favori » garde la ressource dans Mon espace.",
+        "Le curseur « Progression » indique où vous en êtes ; à 100 %, la ressource est marquée terminée.",
+        "« Votre note » (1 à 5 étoiles) aide les autres et affine vos recommandations."
+      ],
+      "tips": ["Le bloc « Ressources similaires » en bas de page propose des contenus proches de celui-ci."]
+    },
+    {
+      "id": "recommandations",
+      "title": "Comprendre vos recommandations",
+      "summary": "La page d'accueil est construite pour vous : chaque carte recommandée affiche la raison de sa présence.",
+      "items": [
+        { "term": "Continuer", "text": "Les ressources commencées et non terminées." },
+        { "term": "Recommandé pour vous", "text": "Selon votre profil et vos interactions, et ce qu'apprécient les personnes au profil proche du vôtre." },
+        { "term": "Tendances", "text": "Ce qui progresse le plus sur les 7 derniers jours." },
+        { "term": "Par technologie", "text": "Les meilleures ressources pour la technologie choisie." },
+        { "term": "Populaires · Nouveautés", "text": "Les plus consultées et les dernières ajoutées." }
+      ],
+      "steps": [
+        "Ajoutez des favoris et notez les ressources : ce sont les signaux les plus forts.",
+        "Terminez les vidéos et les cours commencés : une ressource terminée compte davantage qu'une simple visite.",
+        "Gardez votre métier et vos technologies à jour dans les préférences."
+      ],
+      "tips": ["Au début, les suggestions reposent surtout sur votre profil ; elles deviennent plus personnelles après quelques jours d'utilisation."]
+    },
+    {
+      "id": "mon-espace",
+      "title": "Suivre votre progression",
+      "summary": "Mon espace réunit ce que vous avez gardé, commencé et consulté.",
+      "items": [
+        { "term": "Favoris", "text": "Les ressources enregistrées." },
+        { "term": "En cours", "text": "Les ressources commencées avec leur pourcentage, et celles terminées." },
+        { "term": "Historique", "text": "Vos dernières consultations." },
+        { "term": "Données & confidentialité", "text": "Vos réglages de suivi et la suppression de vos données." }
+      ],
+      "links": [{ "label": "Ouvrir Mon espace", "to": "/me" }]
+    },
+    {
+      "id": "confidentialite",
+      "title": "Vos données et votre compte",
+      "summary": "Vous gardez la main sur ce que la plateforme enregistre.",
+      "items": [
+        { "term": "Suivi des consultations", "text": "Désactivez « Utiliser mes consultations pour améliorer mes recommandations » dans les préférences : vues, lectures et clics ne sont plus enregistrés. Favoris, notes et progression restent pris en compte." },
+        { "term": "Supprimer l'historique", "text": "Efface vos événements et recherches ; favoris et notes sont conservés." },
+        { "term": "Supprimer le compte", "text": "Suppression définitive du compte et de toutes les données associées." },
+        { "term": "Mot de passe oublié", "text": "Utilisez « Mot de passe oublié ? » sur la page de connexion. L'envoi d'e-mail n'étant pas encore activé, l'administrateur vous transmet le lien de réinitialisation (valable 30 minutes)." }
+      ]
+    },
+    {
+      "id": "licences",
+      "title": "Contenus et licences",
+      "summary": "Les ressources appartiennent à leurs auteurs : la plateforme les référence et respecte leur licence.",
+      "items": [
+        { "term": "Intégré", "text": "Licence ouverte : le contenu est lisible dans la plateforme." },
+        { "term": "Attribution requise", "text": "Lisible dans la plateforme, l'auteur et la licence sont affichés." },
+        { "term": "Usage limité", "text": "Lisible pour un usage personnel ou pédagogique, pas commercial." },
+        { "term": "Lien uniquement", "text": "Jamais reproduit : la ressource s'ouvre sur son site d'origine." }
+      ]
+    },
+    {
+      "id": "problemes",
+      "title": "En cas de problème",
+      "summary": "Les situations les plus fréquentes et leur solution.",
+      "items": [
+        { "term": "La vidéo ne démarre pas", "text": "YouTube est peut-être bloqué par votre réseau ou une extension : essayez un autre réseau ou désactivez le bloqueur pour ce site." },
+        { "term": "La source ne s'ouvre pas", "text": "Autorisez les nouveaux onglets pour la plateforme, ou utilisez Ctrl+clic. Si le site d'origine ne répond plus, signalez-le à l'administrateur." },
+        { "term": "Recommandations trop générales", "text": "Complétez votre métier et vos technologies, puis ajoutez quelques favoris." },
+        { "term": "Déconnecté sans raison", "text": "Votre session a expiré : reconnectez-vous." }
+      ]
+    }
+  ]
+}

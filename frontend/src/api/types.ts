@@ -144,3 +144,13 @@ export interface Guide {
   levels: { level: string; expectations: string; deliverables: string; howToProgress: string }[]
   notes: { topic: string; note: string }[]
 }
+
+// ---------------------------------------------------------------- guides intégrés (un par rôle)
+export interface GuideSection {
+  id: string; title: string; summary?: string
+  steps?: string[]; items?: { term: string; text: string }[]; tips?: string[]
+  links?: { label: string; to: string }[]
+}
+export interface PlatformGuide {
+  title: string; audience: 'USER' | 'ADMIN'; intro: string; sections: GuideSection[]
+}

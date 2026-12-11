@@ -6,6 +6,7 @@ target/
 __pycache__/
 *.pyc
 .pytest_cache/
+# modèles entraînés (artefacts), pas le package Python ml-service/app/models
 /models/
 /ml-service/models/
 mlruns/
